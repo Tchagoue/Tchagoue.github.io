@@ -1553,10 +1553,28 @@
       letter-spacing: .12em;
       text-transform: uppercase;
       color: var(--muted);
-      margin-top: 2.5rem;
       margin-bottom: 1rem;
       padding-bottom: .5rem;
       border-bottom: 1px solid rgba(0, 0, 0, .1);
+    }
+
+    .teaching-service-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+      margin-top: 2.5rem;
+    }
+
+    .teaching-service-grid .teaching-list {
+      margin-top: 0;
+    }
+
+    @media (max-width: 900px) {
+      .teaching-service-grid {
+        grid-template-columns: 1fr;
+        gap: 2.2rem;
+      }
     }
 
     /* ── CONTACT ── */
@@ -2640,59 +2658,66 @@
     <div class="section-label">Academic Involvement</div>
     <h2 class="section-title">Teaching &amp; Service</h2>
     <p class="section-lead">Sharing knowledge with engineering students and contributing to the academic and research community.</p>
-    <div class="teaching-list">
-      <div class="teach-item">
-        <div class="teach-icon"><i class="bi bi-graph-up"></i></div>
-        <div>
-          <div class="teach-course">Data Mining & Big Data</div>
-          <div class="teach-meta">3ETI, IRC & ICS · CPE-Lyon · 2023</div>
-        </div>
-      </div>
-      <div class="teach-item">
-        <div class="teach-icon"><i class="bi bi-mouse2-fill"></i></div>
-        <div>
-          <div class="teach-course">Human-Computer Interaction</div>
-          <div class="teach-meta">4IFA · INSA-Lyon · 2024–2025</div>
-        </div>
-      </div>
-      <div class="teach-item">
-        <div class="teach-icon"><i class="bi bi-globe2"></i></div>
-        <div>
-          <div class="teach-course">Computer Science & Digital Society</div>
-          <div class="teach-meta">ISN, FIMI 1–2 · INSA-Lyon · 2026</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="service-subhead">Community &amp; Service</div>
-    <div class="teaching-list" style="margin-top:1rem;">
-      <div class="teach-item">
-        <div class="teach-icon"><i class="bi bi-people-fill"></i></div>
-        <div>
-          <div class="teach-course">PhD Student Representative — Laboratory Council</div>
-          <div class="teach-meta">Sep 2025 – Nov 2026 · Represented doctoral candidates and co-organized lab events</div>
-          <div class="service-links">
-            <a href="https://lnkd.in/p/e_FuTzTg" target="_blank" rel="noopener" class="service-link">
-              <i class="bi bi-linkedin"></i> Event Post 1
-            </a>
-            <a href="https://lnkd.in/p/eezK_dMm" target="_blank" rel="noopener" class="service-link">
-              <i class="bi bi-linkedin"></i> Event Post 2
-            </a>
+    <div class="teaching-service-grid">
+      <div>
+        <div class="service-subhead">Courses Taught</div>
+        <div class="teaching-list">
+          <div class="teach-item">
+            <div class="teach-icon"><i class="bi bi-graph-up"></i></div>
+            <div>
+              <div class="teach-course">Data Mining & Big Data</div>
+              <div class="teach-meta">3ETI, IRC & ICS · CPE-Lyon · 2023</div>
+            </div>
+          </div>
+          <div class="teach-item">
+            <div class="teach-icon"><i class="bi bi-mouse2-fill"></i></div>
+            <div>
+              <div class="teach-course">Human-Computer Interaction</div>
+              <div class="teach-meta">4IFA · INSA-Lyon · 2024–2025</div>
+            </div>
+          </div>
+          <div class="teach-item">
+            <div class="teach-icon"><i class="bi bi-globe2"></i></div>
+            <div>
+              <div class="teach-course">Computer Science & Digital Society</div>
+              <div class="teach-meta">ISN, FIMI 1–2 · INSA-Lyon · 2026</div>
+            </div>
           </div>
         </div>
       </div>
-      <div class="teach-item">
-        <div class="teach-icon"><i class="bi bi-award-fill"></i></div>
-        <div>
-          <div class="teach-course">ICPR 2026 — Local Organizing Team (Volunteer)</div>
-          <div class="teach-meta">International Conference on Pattern Recognition · Lyon, France · 2026</div>
-          <div class="service-links">
-            <a href="https://icpr2026.org/localOrgTeam.html#:~:text=Mihaela%20Scuturici-,Aymar%20Tchagoue,-Iuliia%20Tkachenko" target="_blank" rel="noopener" class="service-link">
-              <i class="bi bi-box-arrow-up-right"></i> Official Team Page
-            </a>
-            <a href="https://lnkd.in/p/eW5wExz4" target="_blank" rel="noopener" class="service-link">
-              <i class="bi bi-linkedin"></i> LinkedIn Post
-            </a>
+
+      <div>
+        <div class="service-subhead">Community &amp; Service</div>
+        <div class="teaching-list">
+          <div class="teach-item">
+            <div class="teach-icon"><i class="bi bi-people-fill"></i></div>
+            <div>
+              <div class="teach-course">PhD Student Representative — Laboratory Council</div>
+              <div class="teach-meta">Sep 2025 – Nov 2026 · Represented doctoral candidates and co-organized lab events</div>
+              <div class="service-links">
+                <a href="https://lnkd.in/p/e_FuTzTg" target="_blank" rel="noopener" class="service-link">
+                  <i class="bi bi-linkedin"></i> Event Post 1
+                </a>
+                <a href="https://lnkd.in/p/eezK_dMm" target="_blank" rel="noopener" class="service-link">
+                  <i class="bi bi-linkedin"></i> Event Post 2
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="teach-item">
+            <div class="teach-icon"><i class="bi bi-award-fill"></i></div>
+            <div>
+              <div class="teach-course">ICPR 2026 — Local Organizing Team (Volunteer)</div>
+              <div class="teach-meta">International Conference on Pattern Recognition · Lyon, France · 2026</div>
+              <div class="service-links">
+                <a href="https://icpr2026.org/localOrgTeam.html#:~:text=Mihaela%20Scuturici-,Aymar%20Tchagoue,-Iuliia%20Tkachenko" target="_blank" rel="noopener" class="service-link">
+                  <i class="bi bi-box-arrow-up-right"></i> Official Team Page
+                </a>
+                <a href="https://lnkd.in/p/eW5wExz4" target="_blank" rel="noopener" class="service-link">
+                  <i class="bi bi-linkedin"></i> LinkedIn Post
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
