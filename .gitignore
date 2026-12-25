@@ -1,0 +1,12 @@
+# Raw large video (use public_html/MEDIA/deusdatum.mp4 instead)
+DeusDatum.mov
+*.mov
+
+# Local backups / drafts
+index_.html
+index (4).html
+index_backup_*.html
+
+# OS & IDE files
+.DS_Store
+.idea/

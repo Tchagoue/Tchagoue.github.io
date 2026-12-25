@@ -1,0 +1,2656 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZY3WQYL7SH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-ZY3WQYL7SH');
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Aymar Tchagoue — AI Engineer &amp; PhD</title>
+  <meta name="description"
+    content="Portfolio of Aymar Tchagoue, AI Engineer and PhD in Artificial Intelligence (INSA-Lyon, LIRIS/IMP). Research in AI-driven polymer design, publications, DeusDatum SaaS platform, teaching, and academic service." />
+  <meta name="author" content="Aymar Tchagoue" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://tchagoue.github.io/" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='28' fill='%23ffffff'%3EA%3Ctspan fill='%23e74c3c'%3ET%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph / LinkedIn preview -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Aymar Tchagoue — AI Engineer &amp; PhD" />
+  <meta property="og:description"
+    content="AI Engineer &amp; PhD (INSA-Lyon, LIRIS/IMP). Publications in AI-driven polymer design, DeusDatum SaaS demo, teaching, and academic service." />
+  <meta property="og:url" content="https://tchagoue.github.io/" />
+  <meta property="og:image" content="https://tchagoue.github.io/public_html/IMG/3.jpg" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aymar Tchagoue — AI Engineer &amp; PhD" />
+  <meta name="twitter:description"
+    content="AI Engineer &amp; PhD (INSA-Lyon, LIRIS/IMP). Publications in AI-driven polymer design, DeusDatum SaaS demo, teaching, and academic service." />
+  <meta name="twitter:image" content="https://tchagoue.github.io/public_html/IMG/3.jpg" />
+
+  <!-- Structured Data (Google Knowledge Graph) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Aymar Tchagoue",
+      "url": "https://tchagoue.github.io/",
+      "image": "https://tchagoue.github.io/public_html/IMG/3.jpg",
+      "jobTitle": "AI Engineer & PhD",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "INSA-Lyon"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "National Higher Polytechnic School of Douala"
+        }
+      ],
+      "knowsAbout": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Polymer Informatics",
+        "Knowledge Modeling",
+        "Reinforcement Learning",
+        "Molecular Generation"
+      ],
+      "sameAs": [
+        "https://github.com/Tchagoue",
+        "https://www.linkedin.com/in/aymar-tchagoue-530539146",
+        "https://hal.science/tel-05676083v2",
+        "https://icpr2026.org/localOrgTeam.html"
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    :root {
+      --crimson: #c0392b;
+      --crimson-dark: #922b21;
+      --rose: #e74c3c;
+      --sand: #f5ede4;
+      --dark: #111111;
+      --dark2: #1c1c1c;
+      --muted: #6b6b6b;
+      --light: #fafaf8;
+      --accent: #e8a87c;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--light);
+      color: var(--dark);
+      overflow-x: hidden;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 {
+      font-family: 'Syne', sans-serif;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2rem 3rem;
+      background: rgba(17, 17, 17, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-brand {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: #fff;
+      text-decoration: none;
+      letter-spacing: -.02em;
+    }
+
+    .nav-brand span {
+      color: var(--rose);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.35rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.7);
+      text-decoration: none;
+      font-size: .86rem;
+      white-space: nowrap;
+      transition: color .2s;
+    }
+
+    .nav-links a:hover {
+      color: #fff;
+    }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--dark);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero-noise {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .hero-left {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 9rem 4rem 4rem 5rem;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: var(--crimson);
+      color: #fff;
+      font-size: .75rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: .3rem .8rem;
+      border-radius: 2px;
+      margin-bottom: 1.5rem;
+      width: fit-content;
+    }
+
+    .hero-name {
+      font-size: clamp(2.8rem, 5vw, 4.5rem);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.05;
+      letter-spacing: -.03em;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-name em {
+      font-style: normal;
+      color: transparent;
+      -webkit-text-stroke: 1.5px var(--rose);
+    }
+
+    .hero-sub {
+      color: rgba(255, 255, 255, .55);
+      font-size: 1.05rem;
+      line-height: 1.7;
+      max-width: 420px;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary-custom {
+      background: var(--crimson);
+      color: #fff;
+      padding: .75rem 2rem;
+      border-radius: 3px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: .92rem;
+      transition: background .2s, transform .15s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary-custom:hover {
+      background: var(--rose);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-custom {
+      background: transparent;
+      color: rgba(255, 255, 255, .8);
+      padding: .75rem 2rem;
+      border-radius: 3px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: .92rem;
+      border: 1px solid rgba(255, 255, 255, .2);
+      transition: border-color .2s, color .2s;
+    }
+
+    .btn-outline-custom:hover {
+      border-color: #fff;
+      color: #fff;
+    }
+
+    .hero-right {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .hero-img-wrapper {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .hero-img-bg {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80%;
+      height: 70%;
+      background: var(--crimson);
+      opacity: .15;
+      border-radius: 200px 200px 0 0;
+    }
+
+    .hero-img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 75vh;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      filter: grayscale(15%) contrast(1.05);
+    }
+
+    .hero-stat-bar {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 5rem;
+      display: flex;
+      gap: 3rem;
+      z-index: 2;
+    }
+
+    .stat {
+      color: #fff;
+    }
+
+    .stat-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .stat-num span {
+      color: var(--rose);
+    }
+
+    .stat-label {
+      font-size: .78rem;
+      color: rgba(255, 255, 255, .45);
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      margin-top: .2rem;
+    }
+
+    /* ── SECTIONS COMMON ── */
+    section {
+      padding: 6rem 5rem;
+    }
+
+    .section-label {
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      margin-bottom: .8rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      font-weight: 800;
+      letter-spacing: -.02em;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.7;
+      max-width: 560px;
+    }
+
+    /* ── ABOUT ── */
+    #about {
+      background: var(--sand);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+      margin-top: 3rem;
+    }
+
+    .about-text p {
+      color: #444;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+      font-size: 1rem;
+    }
+
+    .about-info {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.2rem;
+      background: #fff;
+      border-radius: 6px;
+      border-left: 3px solid var(--crimson);
+    }
+
+    .info-row i {
+      color: var(--crimson);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .info-row a {
+      color: var(--dark);
+      text-decoration: none;
+      font-size: .92rem;
+    }
+
+    .info-row a:hover {
+      color: var(--crimson);
+    }
+
+    .info-row span {
+      font-size: .92rem;
+    }
+
+    /* ── EXPERIENCE ── */
+    #experience {
+      background: var(--light);
+    }
+
+    .timeline {
+      margin-top: 3rem;
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--crimson), transparent);
+    }
+
+    .tl-item {
+      position: relative;
+      margin-bottom: 3rem;
+      padding-left: 1.8rem;
+    }
+
+    .tl-dot {
+      position: absolute;
+      left: -2.45rem;
+      top: .3rem;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--crimson);
+      border: 2px solid var(--light);
+      box-shadow: 0 0 0 3px rgba(192, 57, 43, .2);
+    }
+
+    .tl-date {
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      margin-bottom: .3rem;
+    }
+
+    .tl-role {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: .1rem;
+    }
+
+    .tl-org {
+      font-size: .9rem;
+      color: var(--muted);
+      margin-bottom: .6rem;
+    }
+
+    .tl-desc {
+      font-size: .92rem;
+      color: #555;
+      line-height: 1.7;
+    }
+
+    .tl-desc li {
+      margin-bottom: .3rem;
+    }
+
+    /* ── PUBLICATIONS ── */
+    #publications {
+      background: var(--dark);
+    }
+
+    #publications .section-title {
+      color: #fff;
+    }
+
+    #publications .section-label {
+      color: var(--accent);
+    }
+
+    #publications .section-lead {
+      color: rgba(255, 255, 255, .5);
+    }
+
+    .pub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .pub-card {
+      background: #1c1c1c;
+      border-radius: 8px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(255, 255, 255, .06);
+      transition: border-color .2s, transform .2s;
+    }
+
+    .pub-card:hover {
+      border-color: var(--crimson);
+      transform: translateY(-4px);
+    }
+
+    .pub-journal {
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: .8rem;
+    }
+
+    .pub-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.4;
+      margin-bottom: .8rem;
+    }
+
+    .pub-authors {
+      font-size: .82rem;
+      color: rgba(255, 255, 255, .4);
+      margin-bottom: 1.2rem;
+      font-style: italic;
+    }
+
+    .pub-year {
+      font-size: .78rem;
+      color: rgba(255, 255, 255, .3);
+      margin-bottom: auto;
+    }
+
+    .pub-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      margin-top: 1.5rem;
+      color: var(--rose);
+      font-size: .85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: gap .2s;
+    }
+
+    .pub-link:hover {
+      gap: .7rem;
+    }
+
+    .pub-badge {
+      display: inline-block;
+      background: rgba(192, 57, 43, .2);
+      color: var(--rose);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: .2rem .6rem;
+      border-radius: 20px;
+      margin-bottom: .8rem;
+    }
+
+    /* ── FEATURED PHD THESIS CARD ── */
+    .thesis-card {
+      margin-top: 1.8rem;
+      background: #1c1c1c;
+      border-radius: 8px;
+      padding: 2rem 2.2rem;
+      border: 1px solid rgba(192, 57, 43, .32);
+      border-left: 4px solid var(--crimson);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      transition: border-color .2s, transform .2s;
+    }
+
+    .thesis-card:hover {
+      border-color: var(--rose);
+      transform: translateY(-3px);
+    }
+
+    .thesis-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .thesis-card .pub-title {
+      font-size: 1.15rem;
+      margin-bottom: .5rem;
+    }
+
+    .thesis-card .pub-authors {
+      margin-bottom: .6rem;
+    }
+
+    .thesis-card .pub-year {
+      line-height: 1.6;
+      max-width: 720px;
+    }
+
+    .thesis-cta {
+      flex-shrink: 0;
+    }
+
+    /* ── PDF MODAL ── */
+    .pdf-modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, .88);
+      backdrop-filter: blur(6px);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pdf-modal-overlay.active {
+      display: flex;
+    }
+
+    .pdf-modal {
+      background: #111;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, .1);
+      width: min(94vw, 980px);
+      height: min(92vh, 860px);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 40px 100px rgba(0, 0, 0, .7);
+      animation: modalIn .25s ease;
+    }
+
+    @keyframes modalIn {
+      from {
+        opacity: 0;
+        transform: scale(.95) translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    .pdf-modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.1rem 1.6rem;
+      border-bottom: 1px solid rgba(255, 255, 255, .07);
+      background: #1a1a1a;
+      flex-shrink: 0;
+    }
+
+    .pdf-modal-title {
+      font-family: 'Syne', sans-serif;
+      font-size: .9rem;
+      font-weight: 700;
+      color: #fff;
+      max-width: 75%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .pdf-modal-actions {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+    }
+
+    .pdf-doi-link {
+      font-size: .78rem;
+      color: var(--accent);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: .3rem;
+      border: 1px solid rgba(232, 168, 124, .3);
+      padding: .3rem .7rem;
+      border-radius: 4px;
+      transition: all .2s;
+    }
+
+    .pdf-doi-link:hover {
+      background: rgba(232, 168, 124, .15);
+    }
+
+    .pdf-close {
+      background: rgba(255, 255, 255, .08);
+      border: none;
+      color: rgba(255, 255, 255, .7);
+      cursor: pointer;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      transition: all .2s;
+    }
+
+    .pdf-close:hover {
+      background: var(--crimson);
+      color: #fff;
+    }
+
+    .pdf-frame-container {
+      flex: 1;
+      position: relative;
+      background: #2a2a2a;
+    }
+
+    .pdf-frame {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    .pdf-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.2rem;
+      color: rgba(255, 255, 255, .4);
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .pdf-placeholder i {
+      font-size: 3rem;
+      color: rgba(255, 255, 255, .15);
+    }
+
+    .pdf-placeholder p {
+      font-size: .9rem;
+      line-height: 1.6;
+      max-width: 380px;
+    }
+
+    .pdf-placeholder a {
+      color: var(--rose);
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      border: 1px solid rgba(231, 76, 60, .3);
+      padding: .6rem 1.4rem;
+      border-radius: 4px;
+      margin-top: .5rem;
+      font-size: .88rem;
+      transition: all .2s;
+    }
+
+    .pdf-placeholder a:hover {
+      background: var(--crimson);
+      color: #fff;
+      border-color: var(--crimson);
+    }
+
+    /* ── PUB CARD ACTIONS ── */
+    .pub-actions {
+      display: flex;
+      gap: .8rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+
+    .pub-btn-view {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      background: var(--crimson);
+      color: #fff;
+      padding: .45rem 1.1rem;
+      border-radius: 4px;
+      font-size: .82rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background .2s, transform .15s;
+      text-decoration: none;
+    }
+
+    .pub-btn-view:hover {
+      background: var(--rose);
+      transform: translateY(-1px);
+      color: #fff;
+    }
+
+    .pub-btn-doi {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      color: var(--accent);
+      font-size: .82rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid rgba(232, 168, 124, .3);
+      padding: .45rem 1.1rem;
+      border-radius: 4px;
+      transition: all .2s;
+    }
+
+    .pub-btn-doi:hover {
+      background: rgba(232, 168, 124, .12);
+      border-color: var(--accent);
+    }
+
+    /* ── HERO MEDIA LINK ── */
+    .hero-media-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: .92rem;
+      margin-left: .2rem;
+      border-bottom: 1px solid rgba(232, 168, 124, .35);
+      padding-bottom: 1px;
+      transition: color .2s, border-color .2s, gap .2s;
+    }
+
+    .hero-media-link:hover {
+      color: #fff;
+      border-color: var(--rose);
+      gap: .55rem;
+    }
+
+    /* ── PROJECTS & MEDIA ── */
+    #projects {
+      background: var(--light);
+    }
+
+    .project-showcase {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 3.5rem;
+      align-items: center;
+      margin-top: 2.8rem;
+    }
+
+    .project-frame {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #f5f5f7;
+      border: 1px solid rgba(0, 0, 0, .09);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .12);
+      cursor: pointer;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .project-frame:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 30px 72px rgba(0, 0, 0, .16);
+    }
+
+    .project-video {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      display: block;
+      background: #f5f5f7;
+    }
+
+    .project-video-btn {
+      position: absolute;
+      right: 1rem;
+      bottom: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      background: rgba(17, 17, 17, .84);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, .18);
+      padding: .5rem .95rem;
+      border-radius: 999px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: .8rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background .2s, border-color .2s, transform .2s;
+    }
+
+    .project-frame:hover .project-video-btn,
+    .project-video-btn:hover {
+      background: var(--crimson);
+      border-color: var(--crimson);
+      transform: scale(1.03);
+    }
+
+    .project-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      background: rgba(192, 57, 43, .1);
+      color: var(--crimson);
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: .28rem .75rem;
+      border-radius: 20px;
+      margin-bottom: 1rem;
+    }
+
+    .project-title {
+      font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+      font-weight: 800;
+      letter-spacing: -.02em;
+      color: var(--dark);
+      margin-bottom: .75rem;
+    }
+
+    .project-desc {
+      color: #555;
+      font-size: .95rem;
+      line-height: 1.75;
+      margin-bottom: 1.1rem;
+      text-align: justify;
+    }
+
+    .project-modules {
+      font-size: .85rem;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 1.3rem;
+      padding-left: .9rem;
+      border-left: 2px solid var(--crimson);
+    }
+
+    .project-modules strong {
+      color: var(--dark);
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .45rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .project-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+    }
+
+    .project-btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      color: var(--dark);
+      font-size: .82rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid rgba(0, 0, 0, .18);
+      background: #fff;
+      padding: .45rem 1.05rem;
+      border-radius: 4px;
+      transition: all .2s;
+    }
+
+    .project-btn-outline:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+      background: rgba(192, 57, 43, .04);
+    }
+
+    /* ── COMPANION VIDEO CARD ── */
+    .media-strip {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 0, 0, .06);
+      border-left: 3px solid var(--crimson);
+      margin-top: 2.8rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .04);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .media-strip:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 38px rgba(0, 0, 0, .09);
+    }
+
+    .media-thumb-btn {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 190px;
+      border: none;
+      padding: 0;
+      background: #111;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .media-thumb {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .35s ease;
+    }
+
+    .media-thumb-btn:hover .media-thumb {
+      transform: scale(1.04);
+    }
+
+    .media-thumb-scrim {
+      position: absolute;
+      inset: 0;
+      background: rgba(17, 17, 17, .32);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background .2s;
+    }
+
+    .media-thumb-btn:hover .media-thumb-scrim {
+      background: rgba(17, 17, 17, .18);
+    }
+
+    .media-play-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--crimson);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      box-shadow: 0 10px 26px rgba(192, 57, 43, .45);
+      transition: transform .2s, background .2s;
+    }
+
+    .media-thumb-btn:hover .media-play-icon {
+      transform: scale(1.08);
+      background: var(--rose);
+    }
+
+    .media-content {
+      padding: 1.6rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .media-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: .45rem;
+      line-height: 1.3;
+    }
+
+    .media-desc {
+      font-size: .9rem;
+      color: #555;
+      line-height: 1.65;
+      margin-bottom: 1.15rem;
+    }
+
+    /* ── VIDEO MODAL ── */
+    .video-modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1001;
+      background: rgba(0, 0, 0, .9);
+      backdrop-filter: blur(8px);
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    .video-modal-overlay.active {
+      display: flex;
+    }
+
+    .video-modal {
+      background: #111;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, .12);
+      width: min(94vw, 1120px);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 40px 100px rgba(0, 0, 0, .75);
+      animation: modalIn .25s ease;
+    }
+
+    .video-frame-container {
+      position: relative;
+      width: 100%;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-frame-container video {
+      width: 100%;
+      max-height: 78vh;
+      display: block;
+      background: #000;
+    }
+
+    .video-frame-container iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: 78vh;
+      border: none;
+      display: block;
+    }
+
+    /* ── SKILLS ── */
+    #skills {
+      background: var(--sand);
+    }
+
+    .skills-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 5rem;
+      margin-top: 3rem;
+      align-items: start;
+    }
+
+    .skill-category {
+      margin-bottom: 2rem;
+    }
+
+    .skill-cat-title {
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1rem;
+      padding-bottom: .5rem;
+      border-bottom: 1px solid rgba(0, 0, 0, .1);
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+    }
+
+    .skill-tag {
+      background: #fff;
+      border: 1px solid rgba(0, 0, 0, .1);
+      padding: .3rem .85rem;
+      border-radius: 3px;
+      font-size: .83rem;
+      font-weight: 500;
+      transition: background .2s, border-color .2s;
+      cursor: default;
+    }
+
+    .skill-tag:hover {
+      background: var(--crimson);
+      color: #fff;
+      border-color: var(--crimson);
+    }
+
+    .lang-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .lang-item {
+      background: #fff;
+      padding: 1.2rem;
+      border-radius: 6px;
+    }
+
+    .lang-item-anime {
+      background: #fff;
+      padding: 1.2rem;
+      border-radius: 6px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+    }
+
+    .lang-item-anime:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .lang-name {
+      font-weight: 700;
+      margin-bottom: .3rem;
+    }
+
+    .lang-level {
+      font-size: .85rem;
+      color: var(--muted);
+    }
+
+    /* ── EDUCATION ── */
+    #education {
+      background: var(--light);
+    }
+
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .edu-card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 2rem;
+      border-top: 3px solid var(--crimson);
+    }
+
+    .edu-degree {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: .3rem;
+    }
+
+    .edu-school {
+      font-size: .9rem;
+      color: var(--muted);
+      margin-bottom: .4rem;
+    }
+
+    .edu-period {
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--crimson);
+      letter-spacing: .06em;
+    }
+
+    .edu-desc {
+      font-size: .88rem;
+      color: #666;
+      margin-top: .8rem;
+      line-height: 1.6;
+    }
+
+    /* ── TEACHING ── */
+    #teaching {
+      background: var(--sand);
+    }
+
+    .teaching-list {
+      margin-top: 3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .teach-item {
+      background: #fff;
+      padding: 1.5rem 2rem;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .teach-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--crimson);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.1rem;
+    }
+
+    .teach-course {
+      font-weight: 700;
+      margin-bottom: .2rem;
+    }
+
+    .teach-meta {
+      font-size: .85rem;
+      color: var(--muted);
+    }
+
+    .service-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      margin-top: .65rem;
+    }
+
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .35rem;
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--crimson);
+      text-decoration: none;
+      border: 1px solid rgba(192, 57, 43, .25);
+      background: rgba(192, 57, 43, .04);
+      padding: .25rem .65rem;
+      border-radius: 4px;
+      transition: all .2s;
+    }
+
+    .service-link:hover {
+      background: var(--crimson);
+      color: #fff;
+      border-color: var(--crimson);
+    }
+
+    .service-subhead {
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      padding-bottom: .5rem;
+      border-bottom: 1px solid rgba(0, 0, 0, .1);
+    }
+
+    /* ── CONTACT ── */
+    #contact {
+      background: var(--dark);
+      text-align: center;
+    }
+
+    #contact .section-title {
+      color: #fff;
+    }
+
+    #contact .section-label {
+      color: var(--accent);
+    }
+
+    .contact-sub {
+      color: rgba(255, 255, 255, .5);
+      font-size: 1.05rem;
+      max-width: 480px;
+      margin: 0 auto 2.5rem;
+      line-height: 1.7;
+    }
+
+    .contact-links {
+      display: flex;
+      gap: 1.2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      background: #1c1c1c;
+      color: rgba(255, 255, 255, .8);
+      padding: .85rem 1.8rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: .9rem;
+      border: 1px solid rgba(255, 255, 255, .08);
+      transition: all .2s;
+    }
+
+    .contact-link:hover {
+      background: var(--crimson);
+      color: #fff;
+      border-color: var(--crimson);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #080808;
+      padding: 1.5rem 5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid rgba(255, 255, 255, .05);
+    }
+
+    footer p {
+      color: rgba(255, 255, 255, .3);
+      font-size: .83rem;
+    }
+
+    footer a {
+      color: var(--rose);
+      text-decoration: none;
+    }
+
+    /* ── HAMBURGER ── */
+    .nav-burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: .4rem;
+      z-index: 101;
+    }
+
+    .nav-burger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: all .3s;
+    }
+
+    .nav-burger.open span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .nav-burger.open span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav-burger.open span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .nav-mobile-menu {
+      display: none;
+      position: fixed;
+      top: 60px;
+      left: 0;
+      right: 0;
+      background: rgba(10, 10, 10, .98);
+      backdrop-filter: blur(16px);
+      flex-direction: column;
+      padding: 1rem 2rem 1.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, .08);
+      z-index: 99;
+    }
+
+    .nav-mobile-menu.open {
+      display: flex;
+    }
+
+    .nav-mobile-menu a {
+      color: rgba(255, 255, 255, .8);
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-family: 'Syne', sans-serif;
+      font-weight: 600;
+      padding: .85rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, .06);
+      transition: color .2s, padding-left .2s;
+    }
+
+    .nav-mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .nav-mobile-menu a:hover {
+      color: var(--rose);
+      padding-left: .5rem;
+    }
+
+    @media (max-width: 1120px) {
+      nav {
+        padding: 1rem 1.5rem;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .nav-burger {
+        display: flex;
+      }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .thesis-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1.6rem;
+        gap: 1.2rem;
+      }
+
+      nav {
+        padding: 1rem 1.5rem;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .nav-burger {
+        display: flex;
+      }
+
+      /* HERO mobile : image → texte → stats */
+      #hero {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        min-height: 100svh;
+      }
+
+      .hero-left {
+        padding: 2rem 1.5rem;
+        grid-row: 2;
+      }
+
+      /* Image pleine largeur en haut */
+      .hero-right {
+        grid-row: 1;
+        height: 60vw;
+        min-height: 240px;
+        max-height: 400px;
+        padding-top: 60px;
+        /* hauteur nav */
+        align-items: flex-end;
+        justify-content: center;
+      }
+
+      .hero-img-wrapper {
+        height: 100%;
+        width: 100%;
+        align-items: flex-end;
+        justify-content: center;
+      }
+
+      .hero-img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: top center;
+      }
+
+      .hero-img-bg {
+        height: 80%;
+      }
+
+      /* Stat bar : grille 2×2 dans le flux */
+      .hero-stat-bar {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        grid-row: 3;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        padding: 1.5rem;
+        background: rgba(255, 255, 255, .03);
+        border-top: 1px solid rgba(255, 255, 255, .06);
+        z-index: 2;
+      }
+
+      .stat-num {
+        font-size: 1.7rem;
+      }
+
+      section {
+        padding: 3.5rem 1.5rem;
+      }
+
+      .about-grid,
+      .skills-layout,
+      .edu-grid,
+      .project-showcase,
+      .media-strip {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .media-strip {
+        gap: 0;
+      }
+
+      .media-thumb-btn {
+        min-height: 200px;
+      }
+
+      .media-content {
+        padding: 1.4rem 1.5rem;
+      }
+
+      .project-video-btn {
+        right: .75rem;
+        bottom: .75rem;
+        padding: .4rem .8rem;
+        font-size: .75rem;
+      }
+
+      footer {
+        flex-direction: column;
+        gap: .5rem;
+        text-align: center;
+        padding: 1.5rem;
+      }
+    }
+
+    .summer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .summer-card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      border-top: 3px solid var(--crimson);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .summer-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+    }
+
+    .summer-img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .summer-content {
+      padding: 1.5rem 1.7rem 1.8rem;
+    }
+
+    .summer-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: .35rem;
+    }
+
+    .summer-org {
+      font-size: .9rem;
+      color: var(--muted);
+      margin-bottom: .5rem;
+    }
+
+    .summer-period {
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--crimson);
+      letter-spacing: .06em;
+      margin-bottom: 1rem;
+    }
+
+    .summer-desc {
+      font-size: .88rem;
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 1.2rem;
+    }
+
+    .summer-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      color: var(--crimson);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: .88rem;
+      transition: gap .2s ease;
+    }
+
+    .summer-link:hover {
+      gap: .7rem;
+    }
+
+    @media (max-width: 900px) {
+      .summer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .summer-img {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-brand" href="#hero">Aymar <span>T.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#summer-schools">Summer Schools</a></li>
+      <li><a href="#teaching">Teaching &amp; Service</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav-mobile-menu" id="navMobile">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#experience" onclick="closeMobile()">Experience</a>
+    <a href="#publications" onclick="closeMobile()">Publications</a>
+    <a href="#projects" onclick="closeMobile()">Projects</a>
+    <a href="#skills" onclick="closeMobile()">Skills</a>
+    <a href="#education" onclick="closeMobile()">Education</a>
+    <a href="#summer-schools" onclick="closeMobile()">Summer Schools</a>
+    <a href="#teaching" onclick="closeMobile()">Teaching &amp; Service</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-left">
+      <span class="hero-tag">AI Engineer · PhD</span>
+      <h1 class="hero-name">
+        Aymar<br><em>Tchagoue</em>
+      </h1>
+      <p class="hero-sub">
+        Designing intelligent systems at the intersection of machine learning and materials science. Completed my PhD on
+        AI-assisted polymer discovery at LIRIS/IMP, INSA-Lyon.
+        <a href="#featured-media" class="hero-media-link"><i class="bi bi-play-circle-fill"></i> Watch INSALAB #3</a>
+      </p>
+      <div class="hero-btns">
+        <a href="#publications" class="btn-primary-custom">View Publications</a>
+        <a href="#contact" class="btn-outline-custom">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-img-wrapper">
+        <div class="hero-img-bg"></div>
+        <img class="hero-img" src="public_html/IMG/3.jpg" alt="Aymar Tchagoue presenting at Starthèse" />
+      </div>
+    </div>
+
+    <div class="hero-stat-bar">
+      <div class="stat">
+        <div class="stat-num">3<span>+</span></div>
+        <div class="stat-label">Publications</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">3<span>+</span></div>
+        <div class="stat-label">Years Research</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">4<span>+</span></div>
+        <div class="stat-label">Courses Taught</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">5<span>+</span></div>
+        <div class="stat-label">Engineering Experience</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label">Who I Am</div>
+    <h2 class="section-title">AI researcher</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p style="text-align: justify;">
+          I hold a PhD in Artificial Intelligence from INSA-Lyon, completed within the LIRIS and IMP laboratories. My
+          research focused on <strong>AI-driven polymer design</strong>, combining knowledge modeling, counterexample
+          analysis, property prediction, and guided molecular generation to accelerate the discovery of new materials.
+        </p>
+        <p style="text-align: justify;">
+
+          Before my PhD, I explored a diverse mix of AI, design, and tech.
+          At GEOVECTORIX, I conceived a <strong>virtual and augmented reality platform</strong> for museums,
+          combining spatial analysis with immersive design.
+          Then, as a <strong>design engineer</strong> at TheDIGITALITE, I worked on <strong>parametric designs</strong>
+          across various architectural projects.
+          Earlier, at LIRIS, I explored <strong>federated learning for predictive maintenance</strong>,
+          training models to predict the remaining useful life of turbojet engines in a privacy-preserving setup.
+          I hold a background in AI, computer vision, and robotics engineering.
+
+        </p>
+        <p style="text-align: justify;">
+          Alongside my research, I taught courses on data science, human-computer interaction, and the digital society at
+          CPE-Lyon and INSA-Lyon. I’m passionate about making cutting-edge AI both accessible and impactful.
+        </p>
+
+      </div>
+      <div class="about-info">
+        <div class="info-row">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span>Lyon, France</span>
+        </div>
+        <div class="info-row">
+          <i class="bi bi-envelope-fill"></i>
+          <a href="mailto:tchagoue.aymar@gmail.com"> <span>tchagoue.aymar@gmail.com</span> </a>
+        </div>
+        <div class="info-row">
+          <i class="bi bi-telephone-fill"></i>
+          <a href="tel:+33766047216">+33 7 66 04 72 16</a>
+        </div>
+        <div class="info-row">
+          <i class="bi bi-linkedin"></i>
+          <a href="https://linkedin.com/in/aymar-tchagoue-530539146" target="_blank">linkedin.com/in/aymar-tchagoue</a>
+        </div>
+        <div class="info-row">
+          <i class="bi bi-mortarboard-fill"></i>
+          <span>PhD in AI · Defended 8 June 2026 · ED InfoMaths 512</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-label">Career</div>
+    <h2 class="section-title">Work Experience</h2>
+    <p class="section-lead">A journey from engineering in Cameroon to cutting-edge AI research in Lyon.</p>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Jan 2024 – June 2026</div>
+        <div class="tl-role">PhD</div>
+        <div class="tl-org">LIRIS/IMP · INSA-Lyon · ED InfoMaths 512 · Lyon, France</div>
+        <div class="tl-desc">
+          <strong>Thesis:</strong> "AI for Polymer Design : From Knowledge Modeling–Based Counterexample Analysis to
+          Guided Molecular Generation". My research focused on AI-driven polymer design, combining knowledge modeling,
+          counterexample analysis, property prediction, and guided molecular generation to accelerate the discovery of
+          new materials.
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Feb 2023 – Nov 2026</div>
+        <div class="tl-role">Teacher</div>
+        <div class="tl-org">CPE-Lyon & INSA-Lyon · Lyon, France</div>
+        <div class="tl-desc">
+          <ul style="padding-left:1.2rem;">
+            <li>Computer Science & Digital Society — ISN, FIMI 1–2 · INSA-Lyon (2025-2026)</li>
+            <li>Human-Computer Interaction — 4IFA · INSA-Lyon (2024–2025)</li>
+            <li>Data Mining & Big Data — 3ETI, IRC & ICS · CPE-Lyon (2023)</li>
+
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Nov 2022 – Dec 2023</div>
+        <div class="tl-role">Research Engineer</div>
+        <div class="tl-org">CNRS · LIRIS UMR 5205 / IMP UMR 5223 · Lyon, France</div>
+        <div class="tl-desc">
+          Led the construction of the first AI-driven literature pipeline for polymer data extraction. Designed and
+          built the Epoxy-Amine database from thousands of scientific papers, enabling downstream machine learning
+          models for property prediction.
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Feb 2022 – Aug 2022</div>
+        <div class="tl-role">Research Engineer Intern</div>
+        <div class="tl-org">INSA-Lyon / LIRIS · Lyon, France</div>
+        <div class="tl-desc">
+          Explored federated learning for predictive maintenance. Built models for remaining useful life prediction of
+          turbojet engines using the NASA CMAPSS dataset, achieving competitive accuracy in a privacy-preserving
+          federated setup.
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Sep 2021 – Jan 2022</div>
+        <div class="tl-role">Design Engineer</div>
+        <div class="tl-org">TheDIGITALITE · Yaoundé, Cameroon</div>
+        <div class="tl-desc">
+          Delivered parametric design and domotics projects. Combined CAD modeling with smart home system integration
+          for residential and commercial clients.
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Feb 2021 – Jul 2021</div>
+        <div class="tl-role">Developer Engineer Intern</div>
+        <div class="tl-org">GEOVECTORIX · Douala, Cameroon</div>
+        <div class="tl-desc">
+          Designed and built a virtual and augmented reality platform for the Cameroon National Museum. Conducted
+          cartographic analysis of Yaoundé using satellite and drone imagery processed with ArcGIS.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications">
+    <div class="section-label">Research Output</div>
+    <h2 class="section-title" style="color:#fff;">Publications</h2>
+    <p class="section-lead">All three papers are accepted and published — a milestone I'm genuinely proud of.</p>
+
+    <div class="pub-grid">
+
+      <!-- PUB 1 -->
+      <div class="pub-card">
+        <span class="pub-badge">✓ Accepted · 2025</span>
+        <div class="pub-journal">JCIM — Journal of Chemical Information and Modeling</div>
+        <div class="pub-title">Dual Embedding: A Fine-Tuned Language Model Approach for Accurate Polymer Glass
+          Transition Temperature Prediction</div>
+        <div class="pub-authors">Aymar Tchagoue et al. · 2025</div>
+        <div class="pub-year">A fine-tuning approach combining dual molecular embeddings with BERT-based LMs to achieve
+          state-of-the-art Tg prediction across diverse polymer families.</div>
+        <div class="pub-actions">
+          <a href="https://doi.org/10.1021/acs.jcim.5c02469" target="_blank" class="pub-btn-doi">
+            <i class="bi bi-link-45deg"></i> DOI
+          </a>
+
+          <a href="public_html/pub1.pdf" download="Dual_Embedding_Polymer_Tg.pdf" class="pub-btn-view" target="_blank">
+            <i class="bi bi-download"></i> Download
+          </a>
+
+        </div>
+      </div>
+
+      <!-- PUB 2 -->
+      <div class="pub-card">
+        <span class="pub-badge">✓ Accepted · 2026</span>
+        <div class="pub-journal">DKE — Data & Knowledge Engineering</div>
+        <div class="pub-title">CCASL: Counterexamples to Comparative Analysis of Scientific Literature — Application to
+          Polymers</div>
+        <div class="pub-authors">Aymar Tchagoue et al. · 2026</div>
+        <div class="pub-year">A novel framework using counterexample-driven logic to support automated comparative
+          analysis of scientific claims, applied to polymer property literature.</div>
+        <div class="pub-actions">
+          <a href="https://doi.org/10.1016/j.datak.2026.102574" target="_blank" class="pub-btn-doi">
+            <i class="bi bi-link-45deg"></i> DOI
+          </a>
+
+          <a href="public_html/pub2.pdf" download="CCASL.pdf" class="pub-btn-view" target="_blank">
+            <i class="bi bi-download"></i> Download
+          </a>
+        </div>
+      </div>
+
+      <!-- PUB 3 -->
+      <div class="pub-card">
+        <span class="pub-badge">✓ Accepted · 2026</span>
+        <div class="pub-journal">JCIM — Journal of Chemical Information and Modeling</div>
+        <div class="pub-title">Multi-Score Reinforcement Learning for High-Tg Polyimide Design</div>
+        <div class="pub-authors">Aymar Tchagoue et al. · 2026</div>
+        <div class="pub-year">A reinforcement learning strategy leveraging multiple reward signals to guide the de novo
+          molecular generation of high glass-transition-temperature polyimides.</div>
+        <div class="pub-actions">
+          <a href="https://doi.org/10.1021/acs.jcim.5c02807" target="_blank" class="pub-btn-doi">
+            <i class="bi bi-link-45deg"></i> DOI
+          </a>
+
+          <a href="public_html/pub3.pdf" download="Multi-score-rl-high-tg-polyimide.pdf" class="pub-btn-view"
+            target="_blank">
+            <i class="bi bi-download"></i> Download
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PHD THESIS -->
+    <div class="thesis-card">
+      <div class="thesis-body">
+        <span class="pub-badge"><i class="bi bi-mortarboard-fill"></i> PhD Thesis · 2026</span>
+        <div class="pub-journal">INSA-Lyon · LIRIS / IMP · Open Access (HAL)</div>
+        <div class="pub-title">AI for Polymer Design: From Knowledge Modeling–Based Counterexample Analysis to Guided Molecular Generation</div>
+        <div class="pub-authors">Aymar Tchagoue · Defended 8 June 2026 · NNT: 2026ISAL0035</div>
+        <div class="pub-year">Doctoral dissertation uniting literature-driven polymer data modeling, counterexample analysis, fine-tuned property prediction, and multi-score reinforcement learning for high-Tg polyimide discovery.</div>
+      </div>
+      <div class="thesis-cta">
+        <a href="https://hal.science/tel-05676083v2" target="_blank" rel="noopener" class="pub-btn-view">
+          <i class="bi bi-box-arrow-up-right"></i> Read on HAL
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PDF MODAL -->
+  <div class="pdf-modal-overlay" id="pdfModal" onclick="closeModalOutside(event)">
+    <div class="pdf-modal">
+      <div class="pdf-modal-header">
+        <div class="pdf-modal-title" id="pdfModalTitle">Paper</div>
+        <div class="pdf-modal-actions">
+          <a id="pdfDoiLink" href="#" target="_blank" class="pdf-doi-link">
+            <i class="bi bi-link-45deg"></i> DOI
+          </a>
+          <button class="pdf-close" onclick="closePDF()" title="Close">✕</button>
+        </div>
+      </div>
+      <div class="pdf-frame-container" id="pdfFrameContainer">
+        <!-- injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECTS & MEDIA -->
+  <section id="projects">
+    <div class="section-label">Startup & Media</div>
+    <h2 class="section-title">From Research to Product</h2>
+    <p class="section-lead">Translating doctoral AI research into a working scientific SaaS platform — alongside public science outreach.</p>
+
+    <div class="project-showcase">
+      <div class="project-frame" onclick="openLocalVideo('public_html/MEDIA/deusdatum.mp4', 'DeusDatum — Scientific SaaS Demo', 'https://lnkd.in/p/ewhQAWQr', 'LinkedIn Post')" role="button" tabindex="0" aria-label="Open full DeusDatum demo video" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLocalVideo('public_html/MEDIA/deusdatum.mp4', 'DeusDatum — Scientific SaaS Demo', 'https://lnkd.in/p/ewhQAWQr', 'LinkedIn Post');}">
+        <video class="project-video" src="public_html/MEDIA/deusdatum.mp4" poster="public_html/MEDIA/deusdatum-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+        <button type="button" class="project-video-btn" onclick="event.stopPropagation();openLocalVideo('public_html/MEDIA/deusdatum.mp4', 'DeusDatum — Scientific SaaS Demo', 'https://lnkd.in/p/ewhQAWQr', 'LinkedIn Post');">
+          <i class="bi bi-arrows-fullscreen"></i> Full demo · 3:13
+        </button>
+      </div>
+
+      <div>
+        <span class="project-badge"><i class="bi bi-rocket-takeoff"></i> Startup Contest · Explora Bootcamp</span>
+        <h3 class="project-title">DeusDatum</h3>
+        <p class="project-desc">
+          A containerized scientific SaaS platform conceived for a startup project competition and pitched during the Explora Bootcamp. It brings ML-driven polymer discovery and privacy-preserving document intelligence into one unified workspace.
+        </p>
+        <div class="project-modules">
+          <strong>Key modules:</strong> Property prediction (SMILES drawer), interactive latent-space screening of <strong>17k+ polymers</strong>, OCR/LLM document obfuscation &amp; extraction, schema matching, and counter-example analysis.
+        </div>
+        <div class="project-tags">
+          <span class="skill-tag">React 18</span>
+          <span class="skill-tag">FastAPI</span>
+          <span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">Redis &amp; Celery</span>
+          <span class="skill-tag">MinIO</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">LLM / OCR</span>
+        </div>
+        <div class="project-actions">
+          <button type="button" class="pub-btn-view" onclick="openLocalVideo('public_html/MEDIA/deusdatum.mp4', 'DeusDatum — Scientific SaaS Demo', 'https://lnkd.in/p/ewhQAWQr', 'LinkedIn Post');">
+            <i class="bi bi-play-fill"></i> Watch Demo
+          </button>
+          <a href="https://lnkd.in/p/ewhQAWQr" target="_blank" rel="noopener" class="project-btn-outline">
+            <i class="bi bi-linkedin"></i> My Post
+          </a>
+          <a href="https://lnkd.in/p/ejqs6jvh" target="_blank" rel="noopener" class="project-btn-outline">
+            <i class="bi bi-box-arrow-up-right"></i> Explora Bootcamp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Companion YouTube Video -->
+    <div class="media-strip" id="featured-media">
+      <button type="button" class="media-thumb-btn" onclick="openYouTubeVideo('SGZW2hWzD1M', 'INSALAB #3 — When AI Imagines the Polymers of Tomorrow', 'https://www.youtube.com/watch?v=SGZW2hWzD1M')" aria-label="Play INSALAB #3 video">
+        <img class="media-thumb" src="https://img.youtube.com/vi/SGZW2hWzD1M/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/SGZW2hWzD1M/hqdefault.jpg';" alt="INSALAB #3 video thumbnail — Aymar Tchagoue" />
+        <div class="media-thumb-scrim">
+          <div class="media-play-icon"><i class="bi bi-play-fill" style="margin-left:3px;"></i></div>
+        </div>
+      </button>
+      <div class="media-content">
+        <div class="section-label" style="margin-bottom:.4rem;">Featured Interview · INSA-Lyon</div>
+        <div class="media-title">INSALAB #3 — When AI Imagines the Polymers of Tomorrow</div>
+        <p class="media-desc">
+          A short video feature introducing my doctoral research at LIRIS/IMP on how artificial intelligence accelerates the discovery and design of next-generation polymer materials.
+        </p>
+        <div class="project-actions">
+          <button type="button" class="pub-btn-view" onclick="openYouTubeVideo('SGZW2hWzD1M', 'INSALAB #3 — When AI Imagines the Polymers of Tomorrow', 'https://www.youtube.com/watch?v=SGZW2hWzD1M');">
+            <i class="bi bi-play-fill"></i> Watch Video
+          </button>
+          <a href="https://www.youtube.com/watch?v=SGZW2hWzD1M" target="_blank" rel="noopener" class="project-btn-outline">
+            <i class="bi bi-youtube"></i> Open on YouTube
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO MODAL -->
+  <div class="video-modal-overlay" id="videoModal" onclick="closeVideoOutside(event)">
+    <div class="video-modal">
+      <div class="pdf-modal-header">
+        <div class="pdf-modal-title" id="videoModalTitle">Video</div>
+        <div class="pdf-modal-actions">
+          <a id="videoExternalLink" href="#" target="_blank" rel="noopener" class="pdf-doi-link">
+            <i class="bi bi-box-arrow-up-right"></i> <span id="videoExternalLabel">Open</span>
+          </a>
+          <button class="pdf-close" onclick="closeVideo()" title="Close">✕</button>
+        </div>
+      </div>
+      <div class="video-frame-container" id="videoFrameContainer"></div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">Toolkit</div>
+    <h2 class="section-title">Skills & Languages</h2>
+
+    <div class="skills-layout">
+
+
+      <div>
+
+
+        <div class="skill-category">
+          <div class="skill-cat-title">Programming</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C/C++</span>
+            <span class="skill-tag">MATLAB</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">KNIME</span>
+            <span class="skill-tag">...</span>
+          </div>
+        </div>
+
+
+        <div class="skill-category">
+          <div class="skill-cat-title">Artificial Intelligence</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Deep Learning</span>
+            <span class="skill-tag">Machine Learning</span>
+            <span class="skill-tag">Graph Neural Networks</span>
+            <span class="skill-tag">Transformers</span>
+            <span class="skill-tag">Representation Learning</span>
+            <span class="skill-tag">Reinforcement Learning</span>
+            <span class="skill-tag">LLMs / Fine-tuning</span>
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">Flower</span>
+            <span class="skill-tag">Knowledge Modeling</span>
+            <span class="skill-tag">...</span>
+          </div>
+        </div>
+
+
+        <div class="skill-category">
+          <div class="skill-cat-title">AI for Materials & Polymers</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Polymer Informatics</span>
+            <span class="skill-tag">Molecular Descriptors</span>
+            <span class="skill-tag">SMILES</span>
+            <span class="skill-tag">PSMILES</span>
+            <span class="skill-tag">BigSMILES</span>
+            <span class="skill-tag">Property Prediction Modeling</span>
+            <span class="skill-tag">De novo Molecular Generation</span>
+            <span class="skill-tag">Experimental Design</span>
+            <span class="skill-tag">Statistical Modeling</span>
+            <span class="skill-tag">RDKit</span>
+            <span class="skill-tag">...</span>
+          </div>
+        </div>
+
+
+        <div class="skill-category">
+          <div class="skill-cat-title">Engineering & Design</div>
+          <div class="skill-tags">
+            <span class="skill-tag">AutoCAD</span>
+            <span class="skill-tag">SolidWorks</span>
+            <span class="skill-tag">Revit</span>
+            <span class="skill-tag">Rhinoceros</span>
+            <span class="skill-tag">Proteus</span>
+            <span class="skill-tag">Raspberry Pi</span>
+            <span class="skill-tag">...</span>
+          </div>
+        </div>
+
+
+        <div class="skill-category">
+          <div class="skill-cat-title">3D & Geospatial</div>
+          <div class="skill-tags">
+            <span class="skill-tag">ArcGIS</span>
+            <span class="skill-tag">Unity</span>
+            <span class="skill-tag">Unreal Engine</span>
+            <span class="skill-tag">AR/VR</span>
+            <span class="skill-tag">Oculus VR</span>
+            <span class="skill-tag">...</span>
+          </div>
+        </div>
+
+
+      </div>
+
+
+
+      <div>
+        <div class="skill-cat-title"
+          style="font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:1px solid rgba(0,0,0,.1);">
+          Languages</div>
+        <div class="lang-grid">
+          <div class="lang-item">
+            <div class="lang-name">🇫🇷 Français</div>
+            <div class="lang-level">Full Professional Proficiency</div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-name">🇬🇧 English</div>
+            <div class="lang-level">Full Professional Proficiency</div>
+          </div>
+        </div>
+
+        <div class="skill-cat-title"
+          style="font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:2rem;margin-bottom:1rem;padding-bottom:.5rem;border-bottom:1px solid rgba(0,0,0,.1);">
+          Research Communication</div>
+        <div style="display:flex;flex-direction:column;gap:.8rem;">
+
+          <a href="https://depos33.sciencesconf.org/?lang=fr" , target="_blank" ,
+            style="color: inherit; text-decoration: none;">
+            <div class="lang-item-anime">
+              <div class="lang-name">DEPOS - Colloques DEformation des POlymères Solides · Oct 2026</div>
+              <div class="lang-level">Invited Speaker — Panel Discussion on the Impact of AI on Polymer Science</div>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/posts/aymar-tchagoue-530539146_im-thrilled-to-announce-that-my-presentation-ugcPost-7463300421609148416-fdom?utm_source=share&utm_medium=member_desktop&rcm=ACoAACNRjrQBdeUGpbMKm0Ebmwv9_ErRnMnWz6E"
+            , target="_blank" , style="color: inherit; text-decoration: none;">
+            <div class="lang-item-anime">
+              <div class="lang-name">EUPOC - EUropean POlymer Conference · May 2026</div>
+              <div class="lang-level">Oral presentation — Multi-Score Reinforcement Learning for High Tg Polyimide
+                Discovery</div>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/posts/insalyon-rechercheinsalyon-innovation-ugcPost-7384984242864300032-JHRX?utm_source=share&utm_medium=member_desktop&rcm=ACoAACNRjrQBdeUGpbMKm0Ebmwv9_ErRnMnWz6E"
+            , target="_blank" , style="color: inherit; text-decoration: none;">
+            <div class="lang-item-anime">
+              <div class="lang-name">IMP High-Throughput Characterization Platform Inauguration · Oct 2025</div>
+              <div class="lang-level">Oral presentation — AI and Polymers: The Role of High-Throughput Strategies in
+                Accelerating Materials Discovery</div>
+            </div>
+          </a>
+
+          <a href="https://imp-days-2024.sciencesconf.org/" , target="_blank" ,
+            style="color: inherit; text-decoration: none;">
+            <div class="lang-item-anime">
+              <div class="lang-name">IMP-Days · Apr 2024</div>
+              <div class="lang-level">Poster — Toward AI-Based Polymer Discovery: Epoxy/Amine Data Collection from
+                Scientific Literature</div>
+            </div>
+          </a>
+
+          <a href="https://hal.science/hal-04538459" , target="_blank" , style="color: inherit; text-decoration: none;">
+            <div class="lang-item-anime">
+              <div class="lang-name">GFP Conference · Nov 2023</div>
+              <div class="lang-level">Oral presentation — Towards AI-Based Polymer Discovery: an Optimized Data
+                Collection System from Epoxy/Amine Tables</div>
+            </div>
+          </a>
+
+          <a href="https://actions.maisondelachimie.com/colloque/chimie-et-intelligence-artificielle/" , target="_blank"
+            , style="color: inherit; text-decoration: none;">
+            <div class="lang-item-anime">
+              <div class="lang-name">Colloque Chimie & IA · Feb 2023</div>
+              <div class="lang-level">Participation</div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-label">Academic Background</div>
+    <h2 class="section-title">Education</h2>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <div class="edu-degree">AI, Vision and Robotics Engineer</div>
+        <div class="edu-school">National Higher Polytechnic School of Douala · Cameroon</div>
+        <div class="edu-period">Sep 2016 – Aug 2021</div>
+        <div class="edu-desc">
+          Five-year engineering degree covering artificial intelligence, computer vision, robotics, embedded systems,
+          and control theory. Graduated with a strong foundation in applied AI and engineering design.
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-degree">PhD in AI</div>
+        <div class="edu-school">INSA-Lyon · ED InfoMaths 512 · LIRIS</div>
+        <div class="edu-period">Sept 2023 – Jun 2026</div>
+        <div class="edu-desc">
+          Doctoral research at the intersection of knowledge representation, machine learning, and polymer chemistry.
+          The thesis introduces novel counterexample analysis and RL-guided generation methods for material design.
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- SUMMER SCHOOLS -->
+  <section id="summer-schools" style="background: var(--sand);">
+    <div class="section-label">Scientific Training</div>
+    <h2 class="section-title">Summer Schools</h2>
+    <div class="summer-grid">
+      <!-- MDD 2024 -->
+      <div class="summer-card">
+        <img src="public_html/IMG/mdd24.jpg" alt="MDD 2024 Summer School" class="summer-img">
+        <div class="summer-content">
+          <div class="summer-title">MDD 2024 — Masses de Données</div>
+          <div class="summer-org">Summer School · Ceillac-en-Queyras, France</div>
+          <div class="summer-period">June 23-28, 2024</div>
+          <div class="summer-desc">
+            Thematic summer school on "Responsible Data Management" covering big data challenges, climate crisis,
+            digital platform regulation, diversity in recommendations, and interpretable machine learning.
+          </div>
+          <a href="https://schools.dvrc.fr/MDD24/index.php?lang=en" target="_blank" class="summer-link">
+            <i class="bi bi-box-arrow-up-right"></i>
+            Visit Website
+          </a>
+        </div>
+      </div>
+      <!-- MDD 2026 -->
+      <div class="summer-card">
+        <img src="public_html/IMG/mdd26.jpg" alt="MDD 2026 Summer School" class="summer-img">
+        <div class="summer-content">
+          <div class="summer-title">MDD 2026 — Data Management for Language Models</div>
+          <div class="summer-org">Summer School · Cargèse, Corsica</div>
+          <div class="summer-period">April 26 - May 2, 2026</div>
+          <div class="summer-desc">
+            Thematic school on data management for language models covering vector indexing, data reduction, provenance,
+            explainable AI, human-AI collaboration, conversational interfaces, and AI regulation.
+          </div>
+          <a href="https://schools.dvrc.fr/MDD26/index.php" target="_blank" class="summer-link">
+            <i class="bi bi-box-arrow-up-right"></i>
+            Visit Website
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- TEACHING & SERVICE -->
+  <section id="teaching" style="background:var(--light);">
+    <div class="section-label">Academic Involvement</div>
+    <h2 class="section-title">Teaching &amp; Service</h2>
+    <p class="section-lead">Sharing knowledge with engineering students and contributing to the academic and research community.</p>
+    <div class="teaching-list">
+      <div class="teach-item">
+        <div class="teach-icon"><i class="bi bi-graph-up"></i></div>
+        <div>
+          <div class="teach-course">Data Mining & Big Data</div>
+          <div class="teach-meta">3ETI, IRC & ICS · CPE-Lyon · 2023</div>
+        </div>
+      </div>
+      <div class="teach-item">
+        <div class="teach-icon"><i class="bi bi-mouse2-fill"></i></div>
+        <div>
+          <div class="teach-course">Human-Computer Interaction</div>
+          <div class="teach-meta">4IFA · INSA-Lyon · 2024–2025</div>
+        </div>
+      </div>
+      <div class="teach-item">
+        <div class="teach-icon"><i class="bi bi-globe2"></i></div>
+        <div>
+          <div class="teach-course">Computer Science & Digital Society</div>
+          <div class="teach-meta">ISN, FIMI 1–2 · INSA-Lyon · 2026</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-subhead">Community &amp; Service</div>
+    <div class="teaching-list" style="margin-top:1rem;">
+      <div class="teach-item">
+        <div class="teach-icon"><i class="bi bi-people-fill"></i></div>
+        <div>
+          <div class="teach-course">PhD Student Representative — Laboratory Council</div>
+          <div class="teach-meta">Sep 2025 – Nov 2026 · Represented doctoral candidates and co-organized lab events</div>
+          <div class="service-links">
+            <a href="https://lnkd.in/p/e_FuTzTg" target="_blank" rel="noopener" class="service-link">
+              <i class="bi bi-linkedin"></i> Event Post 1
+            </a>
+            <a href="https://lnkd.in/p/eezK_dMm" target="_blank" rel="noopener" class="service-link">
+              <i class="bi bi-linkedin"></i> Event Post 2
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="teach-item">
+        <div class="teach-icon"><i class="bi bi-award-fill"></i></div>
+        <div>
+          <div class="teach-course">ICPR 2026 — Local Organizing Team (Volunteer)</div>
+          <div class="teach-meta">International Conference on Pattern Recognition · Lyon, France · 2026</div>
+          <div class="service-links">
+            <a href="https://icpr2026.org/localOrgTeam.html#:~:text=Mihaela%20Scuturici-,Aymar%20Tchagoue,-Iuliia%20Tkachenko" target="_blank" rel="noopener" class="service-link">
+              <i class="bi bi-box-arrow-up-right"></i> Official Team Page
+            </a>
+            <a href="https://lnkd.in/p/eW5wExz4" target="_blank" rel="noopener" class="service-link">
+              <i class="bi bi-linkedin"></i> LinkedIn Post
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">Let's Connect</div>
+    <h2 class="section-title" style="color:#fff;">Get in Touch</h2>
+    <p class="contact-sub">
+      If you’d like to discuss, I’d love to hear from you.
+    </p>
+    <div class="contact-links">
+
+
+      <a href="mailto:tchagoue.aymar@gmail.com" class="contact-link">
+        <i class="bi bi-envelope-fill"></i> Email Me
+      </a>
+      <a href="https://linkedin.com/in/aymar-tchagoue-530539146" target="_blank" rel="noopener" class="contact-link">
+        <i class="bi bi-linkedin"></i> LinkedIn
+      </a>
+      <a href="https://github.com/Tchagoue" target="_blank" rel="noopener" class="contact-link">
+        <i class="bi bi-github"></i> GitHub
+      </a>
+      <a href="sms:+33766047216" class="contact-link">
+        <i class="bi bi-chat-dots-fill"></i> +33 7 66 04 72 16
+      </a>
+    </div>
+  </section>
+
+
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Aymar Tchagoue · Lyon, France</p>
+    <p> <a href="#publications">Publications</a> · <a href="#contact">Contact</a></p>
+  </footer>
+
+  <script>
+    // ── PDF MODAL ──
+    function openPDF(id, pdfFile, title, doi) {
+      const modal = document.getElementById('pdfModal');
+      const container = document.getElementById('pdfFrameContainer');
+      const titleEl = document.getElementById('pdfModalTitle');
+      const doiLink = document.getElementById('pdfDoiLink');
+
+      titleEl.textContent = title;
+      doiLink.href = doi;
+      container.innerHTML = '';
+
+      // Try loading local PDF, fallback to placeholder
+      const iframe = document.createElement('iframe');
+      iframe.className = 'pdf-frame';
+      iframe.src = pdfFile;
+      iframe.title = title;
+
+      // Placeholder shown if PDF fails to load (file not present locally)
+      const placeholder = document.createElement('div');
+      placeholder.className = 'pdf-placeholder';
+      placeholder.innerHTML = `
+      <i class="bi bi-file-earmark-pdf"></i>
+      <p>The PDF file <strong>${pdfFile}</strong> must be placed in the same folder as <code>index.html</code> for in-page reading.</p>
+      <a href="${doi}" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Access via Publisher (DOI)</a>
+    `;
+
+      iframe.onerror = () => {
+        container.innerHTML = '';
+        container.appendChild(placeholder);
+      };
+
+      // Show placeholder first while loading
+      container.appendChild(placeholder);
+
+      // Swap to iframe
+      setTimeout(() => {
+        container.innerHTML = '';
+        container.appendChild(iframe);
+        // If still blank after 3s (cross-origin block), show placeholder
+        setTimeout(() => {
+          try {
+            const doc = iframe.contentDocument || iframe.contentWindow.document;
+            if (!doc || doc.readyState === 'complete' && (!doc.body || doc.body.innerHTML === '')) {
+              container.innerHTML = '';
+              container.appendChild(placeholder);
+            }
+          } catch (e) {
+            // Cross-origin: iframe likely loaded something (the DOI page) — keep it
+          }
+        }, 3000);
+      }, 100);
+
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePDF() {
+      const modal = document.getElementById('pdfModal');
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+      document.getElementById('pdfFrameContainer').innerHTML = '';
+    }
+
+    function closeModalOutside(e) {
+      if (e.target === document.getElementById('pdfModal')) closePDF();
+    }
+
+    // ── VIDEO MODAL ──
+    function openLocalVideo(src, title, externalUrl, externalLabel) {
+      const modal = document.getElementById('videoModal');
+      const container = document.getElementById('videoFrameContainer');
+      const titleEl = document.getElementById('videoModalTitle');
+      const extLink = document.getElementById('videoExternalLink');
+      const extLabel = document.getElementById('videoExternalLabel');
+
+      titleEl.textContent = title;
+      if (externalUrl) {
+        extLink.href = externalUrl;
+        extLabel.textContent = externalLabel || 'Open';
+        extLink.style.display = 'inline-flex';
+      } else {
+        extLink.style.display = 'none';
+      }
+
+      container.innerHTML = '';
+      const video = document.createElement('video');
+      video.src = src;
+      video.poster = 'public_html/MEDIA/deusdatum-poster.jpg';
+      video.controls = true;
+      video.autoplay = true;
+      video.playsInline = true;
+      container.appendChild(video);
+
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openYouTubeVideo(videoId, title, externalUrl) {
+      const modal = document.getElementById('videoModal');
+      const container = document.getElementById('videoFrameContainer');
+      const titleEl = document.getElementById('videoModalTitle');
+      const extLink = document.getElementById('videoExternalLink');
+      const extLabel = document.getElementById('videoExternalLabel');
+
+      titleEl.textContent = title;
+      extLink.href = externalUrl;
+      extLabel.textContent = 'YouTube';
+      extLink.style.display = 'inline-flex';
+
+      container.innerHTML = '';
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+      iframe.title = title;
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.allowFullscreen = true;
+      container.appendChild(iframe);
+
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeVideo() {
+      const modal = document.getElementById('videoModal');
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+      document.getElementById('videoFrameContainer').innerHTML = '';
+    }
+
+    function closeVideoOutside(e) {
+      if (e.target === document.getElementById('videoModal')) closeVideo();
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closePDF();
+        closeVideo();
+      }
+    });
+
+    // ── HAMBURGER ──
+    const burger = document.getElementById('navBurger');
+    const mobileMenu = document.getElementById('navMobile');
+    burger.addEventListener('click', () => {
+      burger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+    function closeMobile() {
+      burger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    }
+    // Ferme le menu si on clique ailleurs
+    document.addEventListener('click', (e) => {
+      if (!burger.contains(e.target) && !mobileMenu.contains(e.target)) {
+        closeMobile();
+      }
+    });
+  </script>
+</body>
+
+</html>
