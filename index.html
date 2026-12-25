@@ -1384,14 +1384,34 @@
 
     .skills-layout {
       display: grid;
-      grid-template-columns: 1fr 1.5fr;
-      gap: 5rem;
-      margin-top: 3rem;
-      align-items: start;
+      grid-template-columns: 1.05fr 1.15fr;
+      gap: 3.5rem;
+      margin-top: 2.3rem;
+      align-items: stretch;
+    }
+
+    .skills-col-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.15rem;
+    }
+
+    .skills-col-right {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .comm-list {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: .65rem;
     }
 
     .skill-category {
-      margin-bottom: 2rem;
+      margin-bottom: 0;
     }
 
     .skill-cat-title {
@@ -1400,23 +1420,23 @@
       letter-spacing: .12em;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 1rem;
-      padding-bottom: .5rem;
+      margin-bottom: .75rem;
+      padding-bottom: .4rem;
       border-bottom: 1px solid rgba(0, 0, 0, .1);
     }
 
     .skill-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: .5rem;
+      gap: .42rem;
     }
 
     .skill-tag {
       background: #fff;
       border: 1px solid rgba(0, 0, 0, .1);
-      padding: .3rem .85rem;
+      padding: .25rem .72rem;
       border-radius: 3px;
-      font-size: .83rem;
+      font-size: .8rem;
       font-weight: 500;
       transition: background .2s, border-color .2s;
       cursor: default;
@@ -1429,20 +1449,21 @@
     }
 
     .lang-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: .75rem;
     }
 
     .lang-item {
       background: #fff;
-      padding: 1.2rem;
+      padding: .62rem .9rem;
       border-radius: 6px;
+      border-left: 3px solid var(--crimson);
     }
 
     .lang-item-anime {
       background: #fff;
-      padding: 1.2rem;
+      padding: .85rem 1.1rem;
       border-radius: 6px;
       transition: transform 0.25s ease, box-shadow 0.25s ease;
       cursor: pointer;
@@ -2466,7 +2487,22 @@
     <div class="skills-layout">
 
 
-      <div>
+      <div class="skills-col-left">
+
+
+        <div class="skill-category">
+          <div class="skill-cat-title">Languages</div>
+          <div class="lang-grid">
+            <div class="lang-item">
+              <div class="lang-name">🇫🇷 Français</div>
+              <div class="lang-level">Full Professional Proficiency</div>
+            </div>
+            <div class="lang-item">
+              <div class="lang-name">🇬🇧 English</div>
+              <div class="lang-level">Full Professional Proficiency</div>
+            </div>
+          </div>
+        </div>
 
 
         <div class="skill-category">
@@ -2554,25 +2590,9 @@
 
 
 
-      <div>
-        <div class="skill-cat-title"
-          style="font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:1px solid rgba(0,0,0,.1);">
-          Languages</div>
-        <div class="lang-grid">
-          <div class="lang-item">
-            <div class="lang-name">🇫🇷 Français</div>
-            <div class="lang-level">Full Professional Proficiency</div>
-          </div>
-          <div class="lang-item">
-            <div class="lang-name">🇬🇧 English</div>
-            <div class="lang-level">Full Professional Proficiency</div>
-          </div>
-        </div>
-
-        <div class="skill-cat-title"
-          style="font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:2rem;margin-bottom:1rem;padding-bottom:.5rem;border-bottom:1px solid rgba(0,0,0,.1);">
-          Research Communication</div>
-        <div style="display:flex;flex-direction:column;gap:.8rem;">
+      <div class="skills-col-right">
+        <div class="skill-cat-title">Research Communication</div>
+        <div class="comm-list">
 
           <a href="https://depos33.sciencesconf.org/?lang=fr" , target="_blank" ,
             style="color: inherit; text-decoration: none;">
