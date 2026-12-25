@@ -1103,6 +1103,19 @@
       margin-bottom: .75rem;
     }
 
+    .deus-tip {
+      display: inline-block;
+      border-bottom: 2px dotted rgba(192, 57, 43, .42);
+      cursor: help;
+      transition: border-color .2s;
+    }
+
+    .deus-tip:hover,
+    .deus-tip:focus-visible {
+      border-bottom-color: var(--crimson);
+      outline: none;
+    }
+
     .project-desc {
       color: #555;
       font-size: .95rem;
@@ -2306,7 +2319,7 @@
 
       <div>
         <span class="project-badge"><i class="bi bi-rocket-takeoff"></i> Startup Contest · Expl'Aura Bootcamp</span>
-        <h3 class="project-title">DeusDatum</h3>
+        <h3 class="project-title"><span class="sms-tip deus-tip" tabindex="0" data-tip="God of Data" title="God of Data">DeusDatum</span></h3>
         <p class="project-desc">
           A containerized scientific SaaS platform conceived for a startup project competition and pitched during the Expl'Aura Bootcamp. It brings ML-driven polymer discovery and privacy-preserving document intelligence into one unified workspace.
         </p>
