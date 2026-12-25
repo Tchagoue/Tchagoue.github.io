@@ -578,30 +578,45 @@
     }
 
     .timeline {
-      margin-top: 3rem;
+      margin-top: 2.8rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5rem;
+      align-items: start;
+    }
+
+    .timeline-col {
       position: relative;
       padding-left: 2rem;
     }
 
-    .timeline::before {
+    .timeline-col::before {
       content: '';
       position: absolute;
       left: 0;
-      top: 0;
+      top: .35rem;
       bottom: 0;
       width: 2px;
-      background: linear-gradient(to bottom, var(--crimson), transparent);
+      background: linear-gradient(to bottom, var(--crimson), rgba(192, 57, 43, .28));
+    }
+
+    .timeline-col:last-child::before {
+      background: linear-gradient(to bottom, rgba(192, 57, 43, .72), transparent);
     }
 
     .tl-item {
       position: relative;
-      margin-bottom: 2.2rem;
-      padding-left: 1.8rem;
+      margin-bottom: 2.1rem;
+      padding-left: .2rem;
+    }
+
+    .timeline-col .tl-item:last-child {
+      margin-bottom: 0;
     }
 
     .tl-dot {
       position: absolute;
-      left: -2.45rem;
+      left: calc(-2rem - 5px);
       top: .3rem;
       width: 12px;
       height: 12px;
@@ -636,10 +651,36 @@
       font-size: .92rem;
       color: #555;
       line-height: 1.7;
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    .tl-desc ul {
+      text-align: left;
     }
 
     .tl-desc li {
       margin-bottom: .3rem;
+    }
+
+    @media (max-width: 960px) {
+      .timeline {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .timeline-col:first-child {
+        padding-bottom: 2.1rem;
+      }
+
+      .timeline-col:first-child::before {
+        background: linear-gradient(to bottom, var(--crimson), rgba(192, 57, 43, .55));
+      }
+
+      .timeline-col:last-child::before {
+        top: 0;
+        background: linear-gradient(to bottom, rgba(192, 57, 43, .55), transparent);
+      }
     }
 
     /* ── PUBLICATIONS ── */
@@ -2139,77 +2180,80 @@
     <p class="section-lead">A journey from engineering in Cameroon to cutting-edge AI research in Lyon.</p>
 
     <div class="timeline">
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-date">Jan 2024 – June 2026</div>
-        <div class="tl-role">PhD</div>
-        <div class="tl-org">LIRIS/IMP · INSA-Lyon · ED InfoMaths 512 · Lyon, France</div>
-        <div class="tl-desc">
-          <strong>Thesis:</strong> "AI for Polymer Design : From Knowledge Modeling–Based Counterexample Analysis to
-          Guided Molecular Generation". My research focused on AI-driven polymer design, combining knowledge modeling,
-          counterexample analysis, property prediction, and guided molecular generation to accelerate the discovery of
-          new materials.
+      <div class="timeline-col">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Jan 2024 – June 2026</div>
+          <div class="tl-role">PhD</div>
+          <div class="tl-org">LIRIS/IMP · INSA-Lyon · ED InfoMaths 512 · Lyon, France</div>
+          <div class="tl-desc">
+            <strong>Thesis:</strong> "AI for Polymer Design : From Knowledge Modeling–Based Counterexample Analysis to
+            Guided Molecular Generation". My research focused on AI-driven polymer design, combining knowledge modeling,
+            counterexample analysis, property prediction, and guided molecular generation to accelerate the discovery of
+            new materials.
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Feb 2023 – Nov 2026</div>
+          <div class="tl-role">Teacher</div>
+          <div class="tl-org">CPE-Lyon &amp; INSA-Lyon · Lyon, France</div>
+          <div class="tl-desc">
+            <ul style="padding-left:1.2rem;">
+              <li>Computer Science &amp; Digital Society — ISN, FIMI 1–2 · INSA-Lyon (2025-2026)</li>
+              <li>Human-Computer Interaction — 4IFA · INSA-Lyon (2024–2025)</li>
+              <li>Data Mining &amp; Big Data — 3ETI, IRC &amp; ICS · CPE-Lyon (2023)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Nov 2022 – Dec 2023</div>
+          <div class="tl-role">Research Engineer</div>
+          <div class="tl-org">CNRS · LIRIS UMR 5205 / IMP UMR 5223 · Lyon, France</div>
+          <div class="tl-desc">
+            Led the construction of the first AI-driven literature pipeline for polymer data extraction. Designed and
+            built the Epoxy-Amine database from thousands of scientific papers, enabling downstream machine learning
+            models for property prediction.
+          </div>
         </div>
       </div>
 
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-date">Feb 2023 – Nov 2026</div>
-        <div class="tl-role">Teacher</div>
-        <div class="tl-org">CPE-Lyon & INSA-Lyon · Lyon, France</div>
-        <div class="tl-desc">
-          <ul style="padding-left:1.2rem;">
-            <li>Computer Science & Digital Society — ISN, FIMI 1–2 · INSA-Lyon (2025-2026)</li>
-            <li>Human-Computer Interaction — 4IFA · INSA-Lyon (2024–2025)</li>
-            <li>Data Mining & Big Data — 3ETI, IRC & ICS · CPE-Lyon (2023)</li>
-
-          </ul>
+      <div class="timeline-col">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Feb 2022 – Aug 2022</div>
+          <div class="tl-role">Research Engineer Intern</div>
+          <div class="tl-org">INSA-Lyon / LIRIS · Lyon, France</div>
+          <div class="tl-desc">
+            Explored federated learning for predictive maintenance. Built models for remaining useful life prediction of
+            turbojet engines using the NASA CMAPSS dataset, achieving competitive accuracy in a privacy-preserving
+            federated setup.
+          </div>
         </div>
-      </div>
 
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-date">Nov 2022 – Dec 2023</div>
-        <div class="tl-role">Research Engineer</div>
-        <div class="tl-org">CNRS · LIRIS UMR 5205 / IMP UMR 5223 · Lyon, France</div>
-        <div class="tl-desc">
-          Led the construction of the first AI-driven literature pipeline for polymer data extraction. Designed and
-          built the Epoxy-Amine database from thousands of scientific papers, enabling downstream machine learning
-          models for property prediction.
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Sep 2021 – Jan 2022</div>
+          <div class="tl-role">Design Engineer</div>
+          <div class="tl-org">TheDIGITALITE · Yaoundé, Cameroon</div>
+          <div class="tl-desc">
+            Delivered parametric design and domotics projects. Combined CAD modeling with smart home system integration
+            for residential and commercial clients.
+          </div>
         </div>
-      </div>
 
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-date">Feb 2022 – Aug 2022</div>
-        <div class="tl-role">Research Engineer Intern</div>
-        <div class="tl-org">INSA-Lyon / LIRIS · Lyon, France</div>
-        <div class="tl-desc">
-          Explored federated learning for predictive maintenance. Built models for remaining useful life prediction of
-          turbojet engines using the NASA CMAPSS dataset, achieving competitive accuracy in a privacy-preserving
-          federated setup.
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-date">Sep 2021 – Jan 2022</div>
-        <div class="tl-role">Design Engineer</div>
-        <div class="tl-org">TheDIGITALITE · Yaoundé, Cameroon</div>
-        <div class="tl-desc">
-          Delivered parametric design and domotics projects. Combined CAD modeling with smart home system integration
-          for residential and commercial clients.
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-date">Feb 2021 – Jul 2021</div>
-        <div class="tl-role">Developer Engineer Intern</div>
-        <div class="tl-org">GEOVECTORIX · Douala, Cameroon</div>
-        <div class="tl-desc">
-          Designed and built a virtual and augmented reality platform for the Cameroon National Museum. Conducted
-          cartographic analysis of Yaoundé using satellite and drone imagery processed with ArcGIS.
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Feb 2021 – Jul 2021</div>
+          <div class="tl-role">Developer Engineer Intern</div>
+          <div class="tl-org">GEOVECTORIX · Douala, Cameroon</div>
+          <div class="tl-desc">
+            Designed and built a virtual and augmented reality platform for the Cameroon National Museum. Conducted
+            cartographic analysis of Yaoundé using satellite and drone imagery processed with ArcGIS.
+          </div>
         </div>
       </div>
     </div>
