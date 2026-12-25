@@ -149,20 +149,118 @@
 
     .nav-links {
       display: flex;
-      gap: 1.35rem;
+      align-items: center;
+      gap: 1.7rem;
       list-style: none;
     }
 
     .nav-links a {
-      color: rgba(255, 255, 255, 0.7);
+      color: rgba(255, 255, 255, 0.72);
       text-decoration: none;
-      font-size: .86rem;
+      font-size: .88rem;
       white-space: nowrap;
       transition: color .2s;
     }
 
     .nav-links a:hover {
       color: #fff;
+    }
+
+    /* ── NAV DROPDOWN (MORE) ── */
+    .nav-more {
+      position: relative;
+    }
+
+    .nav-more-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .3rem;
+      background: none;
+      border: none;
+      color: rgba(255, 255, 255, 0.72);
+      font-family: 'DM Sans', sans-serif;
+      font-size: .88rem;
+      cursor: pointer;
+      padding: .2rem 0;
+      white-space: nowrap;
+      transition: color .2s;
+    }
+
+    .nav-more-btn:hover,
+    .nav-more.open .nav-more-btn {
+      color: #fff;
+    }
+
+    .nav-more-btn i {
+      font-size: .72rem;
+      transition: transform .2s ease;
+    }
+
+    .nav-more.open .nav-more-btn i {
+      transform: rotate(180deg);
+    }
+
+    .nav-dropdown {
+      position: absolute;
+      top: calc(100% + .75rem);
+      right: 0;
+      min-width: 205px;
+      background: rgba(20, 20, 20, 0.98);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, .1);
+      border-radius: 8px;
+      padding: .45rem 0;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, .5);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-6px);
+      transition: opacity .18s ease, transform .18s ease, visibility .18s;
+      z-index: 120;
+    }
+
+    .nav-dropdown::before {
+      content: '';
+      position: absolute;
+      top: -14px;
+      left: 0;
+      right: 0;
+      height: 14px;
+    }
+
+    .nav-more.open .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    @media (hover: hover) {
+      .nav-more:hover .nav-dropdown {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .nav-more:hover .nav-more-btn {
+        color: #fff;
+      }
+
+      .nav-more:hover .nav-more-btn i {
+        transform: rotate(180deg);
+      }
+    }
+
+    .nav-dropdown a {
+      display: block;
+      padding: .65rem 1.15rem;
+      color: rgba(255, 255, 255, .78);
+      font-size: .86rem;
+      transition: background .15s, color .15s, padding-left .15s;
+    }
+
+    .nav-dropdown a:hover {
+      background: rgba(192, 57, 43, .16);
+      color: #fff;
+      padding-left: 1.35rem;
     }
 
     /* ── HERO ── */
@@ -346,7 +444,7 @@
 
     /* ── SECTIONS COMMON ── */
     section {
-      padding: 6rem 5rem;
+      padding: 4.5rem 5rem;
     }
 
     .section-label {
@@ -370,7 +468,7 @@
       color: var(--muted);
       font-size: 1.05rem;
       line-height: 1.7;
-      max-width: 560px;
+      max-width: 780px;
     }
 
     /* ── ABOUT ── */
@@ -452,7 +550,7 @@
 
     .tl-item {
       position: relative;
-      margin-bottom: 3rem;
+      margin-bottom: 2.2rem;
       padding-left: 1.8rem;
     }
 
@@ -1522,7 +1620,7 @@
       padding-left: .5rem;
     }
 
-    @media (max-width: 1120px) {
+    @media (max-width: 960px) {
       nav {
         padding: 1rem 1.5rem;
       }
@@ -1754,9 +1852,16 @@
       <li><a href="#publications">Publications</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#summer-schools">Summer Schools</a></li>
-      <li><a href="#teaching">Teaching &amp; Service</a></li>
+      <li class="nav-more" id="navMore">
+        <button type="button" class="nav-more-btn" id="navMoreBtn" aria-expanded="false" aria-haspopup="true">
+          More <i class="bi bi-chevron-down"></i>
+        </button>
+        <div class="nav-dropdown" role="menu">
+          <a href="#education" role="menuitem" onclick="closeMore()">Education</a>
+          <a href="#summer-schools" role="menuitem" onclick="closeMore()">Summer Schools</a>
+          <a href="#teaching" role="menuitem" onclick="closeMore()">Teaching &amp; Service</a>
+        </div>
+      </li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <button class="nav-burger" id="navBurger" aria-label="Menu">
@@ -2630,8 +2735,28 @@
       if (e.key === 'Escape') {
         closePDF();
         closeVideo();
+        closeMore();
       }
     });
+
+    // ── NAV MORE DROPDOWN ──
+    const navMore = document.getElementById('navMore');
+    const navMoreBtn = document.getElementById('navMoreBtn');
+    function closeMore() {
+      if (!navMore) return;
+      navMore.classList.remove('open');
+      navMoreBtn.setAttribute('aria-expanded', 'false');
+    }
+    if (navMoreBtn) {
+      navMoreBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = navMore.classList.toggle('open');
+        navMoreBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+      document.addEventListener('click', (e) => {
+        if (!navMore.contains(e.target)) closeMore();
+      });
+    }
 
     // ── HAMBURGER ──
     const burger = document.getElementById('navBurger');
