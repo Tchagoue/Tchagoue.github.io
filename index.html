@@ -360,12 +360,21 @@
       -webkit-text-stroke: 1.5px var(--rose);
     }
 
+    .hero-intro {
+      display: inline-block;
+      width: fit-content;
+      max-width: 100%;
+    }
+
     .hero-sub {
       color: rgba(255, 255, 255, .55);
       font-size: 1.05rem;
       line-height: 1.7;
-      max-width: 420px;
+      width: 0;
+      min-width: 100%;
       margin-bottom: 2.5rem;
+      text-align: justify;
+      hyphens: auto;
     }
 
     .hero-btns {
@@ -513,7 +522,7 @@
       color: var(--muted);
       font-size: 1.05rem;
       line-height: 1.7;
-      max-width: 780px;
+      max-width: none;
     }
 
     /* ── ABOUT ── */
@@ -523,10 +532,10 @@
 
     .about-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 5rem;
-      align-items: start;
-      margin-top: 3rem;
+      grid-template-columns: 1.2fr 0.85fr;
+      gap: 4rem;
+      align-items: center;
+      margin-top: 2.5rem;
     }
 
     .about-text p {
@@ -578,52 +587,50 @@
     }
 
     .timeline {
+      position: relative;
       margin-top: 2.8rem;
+      padding-bottom: 3rem;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 3.5rem;
+      grid-template-rows: repeat(3, auto);
+      grid-auto-flow: column;
+      column-gap: 4.5rem;
+      row-gap: 2.2rem;
       align-items: start;
     }
 
-    .timeline-col {
-      position: relative;
-      padding-left: 2rem;
-    }
-
-    .timeline-col::before {
-      content: '';
+    .tl-connector {
       position: absolute;
-      left: 0;
-      top: .35rem;
-      bottom: 0;
-      width: 2px;
-      background: linear-gradient(to bottom, var(--crimson), rgba(192, 57, 43, .28));
-    }
-
-    .timeline-col:last-child::before {
-      background: linear-gradient(to bottom, rgba(192, 57, 43, .72), transparent);
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      overflow: visible;
     }
 
     .tl-item {
       position: relative;
-      margin-bottom: 2.1rem;
-      padding-left: .2rem;
-    }
-
-    .timeline-col .tl-item:last-child {
+      z-index: 2;
+      padding-left: 2rem;
       margin-bottom: 0;
     }
 
     .tl-dot {
       position: absolute;
-      left: calc(-2rem - 5px);
-      top: .3rem;
+      left: 0;
+      top: .32rem;
       width: 12px;
       height: 12px;
       border-radius: 50%;
       background: var(--crimson);
       border: 2px solid var(--light);
-      box-shadow: 0 0 0 3px rgba(192, 57, 43, .2);
+      box-shadow: 0 0 0 3px rgba(192, 57, 43, .22);
+      z-index: 3;
+    }
+
+    .tl-item:first-of-type .tl-dot {
+      box-shadow: 0 0 0 4px rgba(192, 57, 43, .3);
     }
 
     .tl-date {
@@ -666,20 +673,10 @@
     @media (max-width: 960px) {
       .timeline {
         grid-template-columns: 1fr;
-        gap: 0;
-      }
-
-      .timeline-col:first-child {
-        padding-bottom: 2.1rem;
-      }
-
-      .timeline-col:first-child::before {
-        background: linear-gradient(to bottom, var(--crimson), rgba(192, 57, 43, .55));
-      }
-
-      .timeline-col:last-child::before {
-        top: 0;
-        background: linear-gradient(to bottom, rgba(192, 57, 43, .55), transparent);
+        grid-template-rows: auto;
+        grid-auto-flow: row;
+        row-gap: 2.1rem;
+        padding-bottom: .5rem;
       }
     }
 
@@ -1040,21 +1037,21 @@
     .hero-media-link {
       display: inline-flex;
       align-items: center;
-      gap: .4rem;
-      color: var(--accent);
+      gap: .35rem;
+      color: #fff;
       text-decoration: none;
       font-weight: 500;
-      font-size: .92rem;
-      margin-left: .2rem;
-      border-bottom: 1px solid rgba(232, 168, 124, .35);
+      font-size: .95rem;
+      margin-left: .25rem;
+      border-bottom: 1px solid rgba(255, 255, 255, .45);
       padding-bottom: 1px;
-      transition: color .2s, border-color .2s, gap .2s;
+      white-space: nowrap;
+      transition: color .2s, border-color .2s;
     }
 
     .hero-media-link:hover {
-      color: #fff;
+      color: var(--rose);
       border-color: var(--rose);
-      gap: .55rem;
     }
 
     /* ── PROJECTS & MEDIA ── */
@@ -1181,8 +1178,14 @@
     .project-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: .45rem;
+      gap: .38rem;
       margin-bottom: 1.6rem;
+    }
+
+    .project-tags .skill-tag {
+      padding: .24rem .62rem;
+      font-size: .78rem;
+      white-space: nowrap;
     }
 
     .project-actions {
@@ -1442,16 +1445,16 @@
     }
 
     .lang-item-award {
-      border-left: 3px solid #c9962b;
+      border-left: 3px solid var(--crimson);
     }
 
     .award-badge {
       display: inline-flex;
       align-items: center;
       gap: .38rem;
-      background: rgba(201, 150, 43, .14);
-      color: #8a6210;
-      border: 1px solid rgba(201, 150, 43, .38);
+      background: rgba(192, 57, 43, .12);
+      color: var(--crimson);
+      border: 1px solid rgba(192, 57, 43, .32);
       font-size: .68rem;
       font-weight: 700;
       letter-spacing: .08em;
@@ -1575,8 +1578,8 @@
       font-weight: 600;
       color: var(--crimson);
       text-decoration: none;
-      border: 1px solid rgba(192, 57, 43, .25);
-      background: rgba(192, 57, 43, .04);
+      border: 1px solid rgba(192, 57, 43, .35);
+      background: transparent;
       padding: .25rem .65rem;
       border-radius: 4px;
       transition: all .2s;
@@ -1803,6 +1806,11 @@
       .hero-left {
         padding: 2rem 1.5rem;
         grid-row: 2;
+      }
+
+      .hero-intro,
+      .hero-sub {
+        width: 100%;
       }
 
       /* Image encadrée arrondie en haut */
@@ -2080,14 +2088,16 @@
     <div class="hero-noise"></div>
     <div class="hero-left">
       <span class="hero-tag">AI Engineer · PhD</span>
-      <h1 class="hero-name">
-        Aymar<br><em>Tchagoue</em>
-      </h1>
-      <p class="hero-sub">
-        Designing intelligent systems at the intersection of machine learning and materials science. Completed my PhD on
-        AI-assisted polymer discovery at LIRIS/IMP, INSA-Lyon.
-        <a href="#featured-media" class="hero-media-link"><i class="bi bi-play-circle-fill"></i> Watch INSALAB #3</a>
-      </p>
+      <div class="hero-intro">
+        <h1 class="hero-name">
+          Aymar<br><em>Tchagoue</em>
+        </h1>
+        <p class="hero-sub">
+          Designing intelligent systems at the intersection of machine learning and materials science. Completed my PhD on
+          AI-assisted polymer discovery at LIRIS/IMP, INSA-Lyon.
+          <a href="#featured-media" class="hero-media-link" title="Watch INSALAB #3"><i class="bi bi-play-circle-fill"></i> Watch</a>
+        </p>
+      </div>
       <div class="hero-btns">
         <a href="#publications" class="btn-primary-custom">View Publications</a>
         <a href="#contact" class="btn-outline-custom">Get in Touch</a>
@@ -2126,27 +2136,16 @@
     <div class="about-grid">
       <div class="about-text">
         <p style="text-align: justify;">
-          I hold a PhD in Artificial Intelligence from INSA-Lyon, completed within the LIRIS and IMP laboratories. My
-          research focused on <strong>AI-driven polymer design</strong>, combining knowledge modeling, counterexample
-          analysis, property prediction, and guided molecular generation to accelerate the discovery of new materials.
+          I hold a PhD in Artificial Intelligence from INSA-Lyon (LIRIS / IMP), where my research focused on
+          <strong>AI-driven polymer design</strong> — combining knowledge modeling, counterexample analysis, property
+          prediction, and guided molecular generation to accelerate the discovery of new materials.
         </p>
         <p style="text-align: justify;">
-
-          Before my PhD, I explored a diverse mix of AI, design, and tech.
-          At GEOVECTORIX, I conceived a <strong>virtual and augmented reality platform</strong> for museums,
-          combining spatial analysis with immersive design.
-          Then, as a <strong>design engineer</strong> at TheDIGITALITE, I worked on <strong>parametric designs</strong>
-          across various architectural projects.
-          Earlier, at LIRIS, I explored <strong>federated learning for predictive maintenance</strong>,
-          training models to predict the remaining useful life of turbojet engines in a privacy-preserving setup.
-          I hold a background in AI, computer vision, and robotics engineering.
-
+          With an engineering background in AI, computer vision, and robotics, my prior work spans
+          <strong>federated learning for predictive maintenance</strong>, <strong>parametric design</strong>, and
+          <strong>AR/VR platforms</strong>. Alongside my research, I taught data science, HCI, and digital society at
+          CPE-Lyon and INSA-Lyon.
         </p>
-        <p style="text-align: justify;">
-          Alongside my research, I taught courses on data science, human-computer interaction, and the digital society at
-          CPE-Lyon and INSA-Lyon. I’m passionate about making cutting-edge AI both accessible and impactful.
-        </p>
-
       </div>
       <div class="about-info">
         <div class="info-row">
@@ -2179,81 +2178,79 @@
     <h2 class="section-title">Work Experience</h2>
     <p class="section-lead">A journey from engineering in Cameroon to cutting-edge AI research in Lyon.</p>
 
-    <div class="timeline">
-      <div class="timeline-col">
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-date">Jan 2024 – June 2026</div>
-          <div class="tl-role">PhD</div>
-          <div class="tl-org">LIRIS/IMP · INSA-Lyon · ED InfoMaths 512 · Lyon, France</div>
-          <div class="tl-desc">
-            <strong>Thesis:</strong> "AI for Polymer Design : From Knowledge Modeling–Based Counterexample Analysis to
-            Guided Molecular Generation". My research focused on AI-driven polymer design, combining knowledge modeling,
-            counterexample analysis, property prediction, and guided molecular generation to accelerate the discovery of
-            new materials.
-          </div>
-        </div>
+    <div class="timeline" id="experienceTimeline">
+      <svg class="tl-connector" id="tlConnector" aria-hidden="true"></svg>
 
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-date">Feb 2023 – Nov 2026</div>
-          <div class="tl-role">Teacher</div>
-          <div class="tl-org">CPE-Lyon &amp; INSA-Lyon · Lyon, France</div>
-          <div class="tl-desc">
-            <ul style="padding-left:1.2rem;">
-              <li>Computer Science &amp; Digital Society — ISN, FIMI 1–2 · INSA-Lyon (2025-2026)</li>
-              <li>Human-Computer Interaction — 4IFA · INSA-Lyon (2024–2025)</li>
-              <li>Data Mining &amp; Big Data — 3ETI, IRC &amp; ICS · CPE-Lyon (2023)</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-date">Nov 2022 – Dec 2023</div>
-          <div class="tl-role">Research Engineer</div>
-          <div class="tl-org">CNRS · LIRIS UMR 5205 / IMP UMR 5223 · Lyon, France</div>
-          <div class="tl-desc">
-            Led the construction of the first AI-driven literature pipeline for polymer data extraction. Designed and
-            built the Epoxy-Amine database from thousands of scientific papers, enabling downstream machine learning
-            models for property prediction.
-          </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Jan 2024 – June 2026</div>
+        <div class="tl-role">PhD</div>
+        <div class="tl-org">LIRIS/IMP · INSA-Lyon · ED InfoMaths 512 · Lyon, France</div>
+        <div class="tl-desc">
+          <strong>Thesis:</strong> "AI for Polymer Design : From Knowledge Modeling–Based Counterexample Analysis to
+          Guided Molecular Generation". My research focused on AI-driven polymer design, combining knowledge modeling,
+          counterexample analysis, property prediction, and guided molecular generation to accelerate the discovery of
+          new materials.
         </div>
       </div>
 
-      <div class="timeline-col">
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-date">Feb 2022 – Aug 2022</div>
-          <div class="tl-role">Research Engineer Intern</div>
-          <div class="tl-org">INSA-Lyon / LIRIS · Lyon, France</div>
-          <div class="tl-desc">
-            Explored federated learning for predictive maintenance. Built models for remaining useful life prediction of
-            turbojet engines using the NASA CMAPSS dataset, achieving competitive accuracy in a privacy-preserving
-            federated setup.
-          </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Feb 2023 – Nov 2026</div>
+        <div class="tl-role">Teacher</div>
+        <div class="tl-org">CPE-Lyon &amp; INSA-Lyon · Lyon, France</div>
+        <div class="tl-desc">
+          <ul style="padding-left:1.2rem;">
+            <li>CS &amp; Digital Society — ISN, FIMI 1–2 · INSA-Lyon (2025-2026)</li>
+            <li>Human-Computer Interaction — 4IFA · INSA-Lyon (2024–2025)</li>
+            <li>Data Mining &amp; Big Data — 3ETI, IRC &amp; ICS · CPE-Lyon (2023)</li>
+          </ul>
         </div>
+      </div>
 
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-date">Sep 2021 – Jan 2022</div>
-          <div class="tl-role">Design Engineer</div>
-          <div class="tl-org">TheDIGITALITE · Yaoundé, Cameroon</div>
-          <div class="tl-desc">
-            Delivered parametric design and domotics projects. Combined CAD modeling with smart home system integration
-            for residential and commercial clients.
-          </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Nov 2022 – Dec 2023</div>
+        <div class="tl-role">Research Engineer</div>
+        <div class="tl-org">CNRS · LIRIS UMR 5205 / IMP UMR 5223 · Lyon, France</div>
+        <div class="tl-desc">
+          Led the construction of the first AI-driven literature pipeline for polymer data extraction. Designed and
+          built the Epoxy-Amine database from thousands of scientific papers, enabling downstream machine learning
+          models for property prediction.
         </div>
+      </div>
 
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-date">Feb 2021 – Jul 2021</div>
-          <div class="tl-role">Developer Engineer Intern</div>
-          <div class="tl-org">GEOVECTORIX · Douala, Cameroon</div>
-          <div class="tl-desc">
-            Designed and built a virtual and augmented reality platform for the Cameroon National Museum. Conducted
-            cartographic analysis of Yaoundé using satellite and drone imagery processed with ArcGIS.
-          </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Feb 2022 – Aug 2022</div>
+        <div class="tl-role">Research Engineer Intern</div>
+        <div class="tl-org">INSA-Lyon / LIRIS · Lyon, France</div>
+        <div class="tl-desc">
+          Explored federated learning for predictive maintenance. Built models for remaining useful life prediction of
+          turbojet engines using the NASA CMAPSS dataset, achieving competitive accuracy in a privacy-preserving
+          federated setup.
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Sep 2021 – Jan 2022</div>
+        <div class="tl-role">Design Engineer</div>
+        <div class="tl-org">TheDIGITALITE · Yaoundé, Cameroon</div>
+        <div class="tl-desc">
+          Delivered parametric design and domotics projects. Combined CAD modeling with smart home system integration
+          for residential and commercial clients.
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Feb 2021 – Jul 2021</div>
+        <div class="tl-role">Developer Engineer Intern</div>
+        <div class="tl-org">GEOVECTORIX · Douala, Cameroon</div>
+        <div class="tl-desc">
+          Designed and built a virtual and augmented reality platform for the Cameroon National Museum. Conducted
+          cartographic analysis of Yaoundé using satellite and drone imagery processed with ArcGIS.
         </div>
       </div>
     </div>
@@ -2389,13 +2386,12 @@
           <strong>Key modules:</strong> Property prediction (SMILES drawer), interactive latent-space screening of <strong>17k+ polymers</strong>, OCR/LLM document obfuscation &amp; extraction, schema matching, and counter-example analysis.
         </div>
         <div class="project-tags">
-          <span class="skill-tag">React 18</span>
+          <span class="skill-tag">React</span>
           <span class="skill-tag">FastAPI</span>
           <span class="skill-tag">PostgreSQL</span>
-          <span class="skill-tag">Redis &amp; Celery</span>
-          <span class="skill-tag">MinIO</span>
+          <span class="skill-tag">Celery</span>
           <span class="skill-tag">Docker</span>
-          <span class="skill-tag">LLM / OCR</span>
+          <span class="skill-tag">LLM/OCR</span>
         </div>
         <div class="project-actions">
           <button type="button" class="pub-btn-view" onclick="openLocalVideo('public_html/MEDIA/deusdatum.mp4', 'DeusDatum — Scientific SaaS Demo', 'https://lnkd.in/p/ewhQAWQr', 'LinkedIn Post');">
@@ -2723,7 +2719,7 @@
           <div class="teach-item">
             <div class="teach-icon"><i class="bi bi-globe2"></i></div>
             <div>
-              <div class="teach-course">Computer Science & Digital Society</div>
+              <div class="teach-course">CS &amp; Digital Society</div>
               <div class="teach-meta">ISN, FIMI 1–2 · INSA-Lyon · 2026</div>
             </div>
           </div>
@@ -3020,6 +3016,107 @@
         });
       }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
       sections.forEach(sec => navObserver.observe(sec));
+    }
+
+    // ── CONTINUOUS RED TIMELINE CONNECTOR ──
+    function drawExperienceTimeline() {
+      const container = document.getElementById('experienceTimeline');
+      const svg = document.getElementById('tlConnector');
+      if (!container || !svg) return;
+
+      const items = Array.from(container.querySelectorAll('.tl-item'));
+      const dots = items.map(it => it.querySelector('.tl-dot'));
+      if (items.length < 2 || dots.some(d => !d)) return;
+
+      const w = container.clientWidth;
+      const h = container.scrollHeight;
+      svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+
+      const getOffset = (el) => {
+        let x = 0, y = 0, cur = el;
+        while (cur && cur !== container) {
+          x += cur.offsetLeft;
+          y += cur.offsetTop;
+          cur = cur.offsetParent;
+        }
+        return { x, y };
+      };
+
+      const pts = dots.map(dot => {
+        const o = getOffset(dot);
+        return { x: o.x + dot.offsetWidth / 2, y: o.y + dot.offsetHeight / 2 };
+      });
+      const itemBoxes = items.map(it => {
+        const o = getOffset(it);
+        return { x: o.x, y: o.y, right: o.x + it.offsetWidth, bottom: o.y + it.offsetHeight };
+      });
+
+      const isTwoCol = items.length === 6 && Math.abs(pts[3].x - pts[0].x) > 80;
+      const color = '#c0392b';
+      let d = '';
+      const arrows = [];
+
+      const addArrow = (x, y, dir, size = 5.5) => {
+        if (dir === 'down') {
+          arrows.push(`M ${x - size} ${y - size} L ${x} ${y + size * 0.65} L ${x + size} ${y - size} Z`);
+        } else if (dir === 'up') {
+          arrows.push(`M ${x - size} ${y + size} L ${x} ${y - size * 0.65} L ${x + size} ${y + size} Z`);
+        } else if (dir === 'right') {
+          arrows.push(`M ${x - size} ${y - size} L ${x + size * 0.65} ${y} L ${x - size} ${y + size} Z`);
+        } else if (dir === 'left') {
+          arrows.push(`M ${x + size} ${y - size} L ${x - size * 0.65} ${y} L ${x + size} ${y + size} Z`);
+        }
+      };
+
+      if (isTwoCol) {
+        const x1 = pts[0].x;
+        const x2 = pts[3].x;
+        const col1Right = Math.max(itemBoxes[0].right, itemBoxes[1].right, itemBoxes[2].right);
+        const gutterX = (col1Right + x2) / 2;
+        const maxBottom = Math.max(itemBoxes[2].bottom, itemBoxes[5].bottom);
+        const turnY = Math.min(h - 10, maxBottom + 18);
+        const tipY = pts[0].y - 24;
+        const r = Math.max(4, Math.min(12, Math.abs(gutterX - x1) / 2, Math.abs(x2 - gutterX) / 2));
+
+        // Chronological red thread (2021 -> 2026): 6 -> 5 -> 4 -> gutter down -> bottom left -> 3 -> 2 -> 1 -> arrowhead
+        d = [
+          `M ${x2} ${pts[5].y}`,
+          `L ${x2} ${pts[3].y}`,
+          `L ${gutterX + r} ${pts[3].y}`,
+          `Q ${gutterX} ${pts[3].y} ${gutterX} ${pts[3].y + r}`,
+          `L ${gutterX} ${turnY - r}`,
+          `Q ${gutterX} ${turnY} ${gutterX - r} ${turnY}`,
+          `L ${x1 + r} ${turnY}`,
+          `Q ${x1} ${turnY} ${x1} ${turnY - r}`,
+          `L ${x1} ${tipY + 7}`
+        ].join(' ');
+
+        // Final arrowhead only, pointing up right above PhD (2024-2026)
+        addArrow(x1, tipY + 2, 'up', 6.5);
+      } else {
+        const x = pts[0].x;
+        const tipY = pts[0].y - 24;
+        d = `M ${x} ${pts[pts.length - 1].y} L ${x} ${tipY + 7}`;
+        addArrow(x, tipY + 2, 'up', 6.5);
+      }
+
+      svg.innerHTML =
+        `<path d="${d}" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />` +
+        arrows.map(a => `<path d="${a}" fill="${color}" />`).join('');
+    }
+
+    const expTimelineEl = document.getElementById('experienceTimeline');
+    if (expTimelineEl) {
+      drawExperienceTimeline();
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(() => requestAnimationFrame(drawExperienceTimeline)).observe(expTimelineEl);
+      } else {
+        window.addEventListener('resize', drawExperienceTimeline);
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(drawExperienceTimeline);
+      }
+      window.addEventListener('load', drawExperienceTimeline);
     }
   </script>
 </body>
