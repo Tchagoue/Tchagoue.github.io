@@ -18,6 +18,7 @@
     content="Portfolio of Aymar Tchagoue, AI Engineer and PhD in Artificial Intelligence (INSA-Lyon, LIRIS/IMP). Research in AI-driven polymer design, publications, DeusDatum SaaS platform, teaching, and academic service." />
   <meta name="author" content="Aymar Tchagoue" />
   <meta name="robots" content="index, follow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <link rel="canonical" href="https://tchagoue.github.io/" />
   <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='28' fill='%23ffffff'%3EA%3Ctspan fill='%23e74c3c'%3ET%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
@@ -162,8 +163,48 @@
       transition: color .2s;
     }
 
-    .nav-links a:hover {
+    .nav-links a:hover,
+    .nav-links a.active {
       color: #fff;
+    }
+
+    .nav-links a.active {
+      position: relative;
+    }
+
+    .nav-links a.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -6px;
+      height: 2px;
+      background: var(--rose);
+      border-radius: 2px;
+    }
+
+    .nav-dropdown a.active {
+      color: #fff;
+      background: rgba(192, 57, 43, .2);
+    }
+
+    .nav-dropdown a.active::after {
+      display: none;
+    }
+
+    .nav-more.has-active .nav-more-btn {
+      color: #fff;
+    }
+
+    .nav-more.has-active .nav-more-btn::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -6px;
+      height: 2px;
+      background: var(--rose);
+      border-radius: 2px;
     }
 
     /* ── NAV DROPDOWN (MORE) ── */
@@ -372,42 +413,45 @@
       position: relative;
       z-index: 1;
       display: flex;
-      align-items: flex-end;
+      align-items: center;
       justify-content: center;
       overflow: hidden;
-      padding: 0;
+      padding: 6.5rem 4rem 3.5rem 1.5rem;
     }
 
     .hero-img-wrapper {
       position: relative;
       width: 100%;
-      height: 100%;
+      max-width: 620px;
+      height: 72vh;
+      max-height: 620px;
       display: flex;
-      align-items: flex-end;
+      align-items: center;
       justify-content: center;
     }
 
     .hero-img-bg {
-      position: absolute;
-      bottom: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 80%;
-      height: 70%;
-      background: var(--crimson);
-      opacity: .15;
-      border-radius: 200px 200px 0 0;
+      display: none;
     }
 
     .hero-img {
       position: relative;
       z-index: 2;
       width: 100%;
-      height: 75vh;
+      height: 100%;
       object-fit: cover;
-      object-position: top center;
+      object-position: 35% top;
       display: block;
-      filter: grayscale(15%) contrast(1.05);
+      border-radius: 24px;
+      border: 1px solid rgba(255, 255, 255, .1);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .5);
+      filter: grayscale(10%) contrast(1.04);
+      transition: transform .4s ease, box-shadow .4s ease;
+    }
+
+    .hero-img:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, .6);
     }
 
     .hero-stat-bar {
@@ -445,6 +489,7 @@
     /* ── SECTIONS COMMON ── */
     section {
       padding: 4.5rem 5rem;
+      scroll-margin-top: 72px;
     }
 
     .section-label {
@@ -1123,6 +1168,7 @@
       border: 1px solid rgba(0, 0, 0, .06);
       border-left: 3px solid var(--crimson);
       margin-top: 2.8rem;
+      scroll-margin-top: 104px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, .04);
       transition: transform .25s ease, box-shadow .25s ease;
     }
@@ -1687,22 +1733,22 @@
         grid-row: 2;
       }
 
-      /* Image pleine largeur en haut */
+      /* Image encadrée arrondie en haut */
       .hero-right {
         grid-row: 1;
-        height: 60vw;
-        min-height: 240px;
-        max-height: 400px;
-        padding-top: 60px;
-        /* hauteur nav */
-        align-items: flex-end;
+        height: auto;
+        padding: 76px 1.5rem 0;
+        align-items: center;
         justify-content: center;
       }
 
       .hero-img-wrapper {
-        height: 100%;
+        height: 62vw;
+        min-height: 240px;
+        max-height: 380px;
+        max-width: 100%;
         width: 100%;
-        align-items: flex-end;
+        align-items: center;
         justify-content: center;
       }
 
@@ -1710,11 +1756,13 @@
         height: 100%;
         width: 100%;
         object-fit: cover;
-        object-position: top center;
+        object-position: 35% top;
+        border-radius: 18px;
       }
 
       .hero-img-bg {
-        height: 80%;
+        inset: 10px -8px -8px 10px;
+        border-radius: 20px;
       }
 
       /* Stat bar : grille 2×2 dans le flux */
@@ -1858,6 +1906,60 @@
         height: 220px;
       }
     }
+
+    /* ── SMS TOOLTIP ── */
+    .sms-tip {
+      position: relative;
+    }
+
+    .sms-tip::after {
+      content: attr(data-tip);
+      position: absolute;
+      left: 50%;
+      bottom: calc(100% + 8px);
+      transform: translateX(-50%) translateY(4px);
+      background: #111;
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-size: .74rem;
+      font-weight: 500;
+      letter-spacing: .01em;
+      padding: .32rem .65rem;
+      border-radius: 5px;
+      border: 1px solid rgba(255, 255, 255, .14);
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+      transition: opacity .18s ease, transform .18s ease;
+      z-index: 30;
+    }
+
+    .sms-tip:hover::after,
+    .sms-tip:focus-visible::after {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ── SCROLL REVEAL ── */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .55s ease, transform .55s ease;
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-item {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
   </style>
 </head>
 
@@ -1921,7 +2023,6 @@
     </div>
     <div class="hero-right">
       <div class="hero-img-wrapper">
-        <div class="hero-img-bg"></div>
         <img class="hero-img" src="public_html/IMG/3.jpg" alt="Aymar Tchagoue presenting at Starthèse" />
       </div>
     </div>
@@ -1986,7 +2087,7 @@
         </div>
         <div class="info-row">
           <i class="bi bi-telephone-fill"></i>
-          <a href="tel:+33766047216">+33 7 66 04 72 16</a>
+          <a href="sms:+33766047216" class="sms-tip" data-tip="SMS preferred" title="SMS preferred">+33 7 66 04 72 16</a>
         </div>
         <div class="info-row">
           <i class="bi bi-linkedin"></i>
@@ -2204,10 +2305,10 @@
       </div>
 
       <div>
-        <span class="project-badge"><i class="bi bi-rocket-takeoff"></i> Startup Contest · Explora Bootcamp</span>
+        <span class="project-badge"><i class="bi bi-rocket-takeoff"></i> Startup Contest · Expl'Aura Bootcamp</span>
         <h3 class="project-title">DeusDatum</h3>
         <p class="project-desc">
-          A containerized scientific SaaS platform conceived for a startup project competition and pitched during the Explora Bootcamp. It brings ML-driven polymer discovery and privacy-preserving document intelligence into one unified workspace.
+          A containerized scientific SaaS platform conceived for a startup project competition and pitched during the Expl'Aura Bootcamp. It brings ML-driven polymer discovery and privacy-preserving document intelligence into one unified workspace.
         </p>
         <div class="project-modules">
           <strong>Key modules:</strong> Property prediction (SMILES drawer), interactive latent-space screening of <strong>17k+ polymers</strong>, OCR/LLM document obfuscation &amp; extraction, schema matching, and counter-example analysis.
@@ -2229,7 +2330,7 @@
             <i class="bi bi-linkedin"></i> My Post
           </a>
           <a href="https://lnkd.in/p/ejqs6jvh" target="_blank" rel="noopener" class="project-btn-outline">
-            <i class="bi bi-box-arrow-up-right"></i> Explora Bootcamp
+            <i class="bi bi-box-arrow-up-right"></i> Expl'Aura Bootcamp
           </a>
         </div>
       </div>
@@ -2604,7 +2705,7 @@
       <a href="https://github.com/Tchagoue" target="_blank" rel="noopener" class="contact-link">
         <i class="bi bi-github"></i> GitHub
       </a>
-      <a href="sms:+33766047216" class="contact-link">
+      <a href="sms:+33766047216" class="contact-link sms-tip" data-tip="SMS preferred" title="SMS preferred">
         <i class="bi bi-chat-dots-fill"></i> +33 7 66 04 72 16
       </a>
     </div>
@@ -2731,8 +2832,9 @@
 
       container.innerHTML = '';
       const iframe = document.createElement('iframe');
-      iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+      iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&playsinline=1`;
       iframe.title = title;
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
       iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       iframe.allowFullscreen = true;
       container.appendChild(iframe);
@@ -2796,6 +2898,47 @@
         closeMobile();
       }
     });
+
+    // ── SCROLL REVEAL ──
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if ('IntersectionObserver' in window && !prefersReducedMotion) {
+      const revealTargets = document.querySelectorAll(
+        '.tl-item, .pub-card, .thesis-card, .project-showcase, .media-strip, .edu-card, .summer-card, .teach-item, .lang-item, .lang-item-anime'
+      );
+      revealTargets.forEach(el => el.classList.add('reveal-item'));
+      const revealObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+      revealTargets.forEach(el => revealObserver.observe(el));
+    }
+
+    // ── ACTIVE NAV LINK ON SCROLL ──
+    if ('IntersectionObserver' in window) {
+      const moreIds = new Set(['education', 'summer-schools', 'teaching']);
+      const navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
+      const sections = document.querySelectorAll('section[id]');
+      const setActiveNav = (id) => {
+        navAnchors.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+        if (navMore) {
+          navMore.classList.toggle('has-active', moreIds.has(id));
+        }
+      };
+      const navObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            setActiveNav(entry.target.id);
+          }
+        });
+      }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
+      sections.forEach(sec => navObserver.observe(sec));
+    }
   </script>
 </body>
 
