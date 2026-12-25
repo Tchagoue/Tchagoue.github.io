@@ -629,8 +629,16 @@
       z-index: 3;
     }
 
-    .tl-item:first-of-type .tl-dot {
-      box-shadow: 0 0 0 4px rgba(192, 57, 43, .3);
+    .tl-item:first-of-type .tl-dot,
+    .tl-item-latest .tl-dot {
+      box-shadow: 0 0 0 4px rgba(192, 57, 43, .32);
+    }
+
+    .tl-latest-mark {
+      font-weight: 800;
+      text-decoration: underline;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
     }
 
     .tl-date {
@@ -2194,9 +2202,9 @@
         </div>
       </div>
 
-      <div class="tl-item">
+      <div class="tl-item tl-item-latest">
         <div class="tl-dot"></div>
-        <div class="tl-date">Feb 2023 – Nov 2026</div>
+        <div class="tl-date">Feb 2023 – <span class="tl-latest-mark">Nov 2026</span> · Latest</div>
         <div class="tl-role">Teacher</div>
         <div class="tl-org">CPE-Lyon &amp; INSA-Lyon · Lyon, France</div>
         <div class="tl-desc">
